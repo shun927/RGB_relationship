@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "RGBIR") (type "KiCad") (uri "${KIPRJMOD}/RGBIR.pretty") (options "") (descr "IR head formed lead draft")))

@@ -1,0 +1,8 @@
+CENTRAL REV G: ELECTRICAL DESIGN CHECKED; PHYSICAL MODULE/PLACEMENT CHECKS PENDING.
+Finished single board 60 x 38 x 1.6 mm. PCB quantity5, assembled quantity5.
+Assemble ONLY the 15 uploaded BOM designators, all TOP: 13 SMT plus J2/J3 THT. C3 is new.
+Leave SW1, U1, U4, J1, R7 and R8 unpopulated. SW1 SS-12D00G3 is hand installed.
+Preserve outline, all existing holes/socket positions; review any factory panelization.
+J1 pin1=GND/pin2=VBAT. J2 pin1=LED_VBAT/2=GND/3=DATA. J3 pin1=3V3/2=GND/3=TX/4=RX.
+Confirm PH pin1, all lead holes and key orientation in final factory placement.
+No module/battery connection or programming/function test. No substitutions.

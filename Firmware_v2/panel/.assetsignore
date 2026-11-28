@@ -1,0 +1,3 @@
+# publish index.html only
+*
+!index.html

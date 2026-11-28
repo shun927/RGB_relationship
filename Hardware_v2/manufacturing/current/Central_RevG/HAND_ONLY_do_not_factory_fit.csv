@@ -1,0 +1,5 @@
+﻿"Reference","Quantity_per_board","Boards_per_device","Quantity_per_device","Value","Manufacturer","MPN","Footprint","Side","Assembly_owner","Technology","Notes"
+"U1","1","1","1","XIAO ESP32-S3","Seeed","Seeed XIAO ESP32-S3","RGB_Central:XIAO_S3_Socket_OneBATJumper","Top","Hand","THT","Hand: two7-way FHU sockets; XIAO pins; one detachable BAT+ wire at pad15; +2.5mm PCB X shift."
+"U4","1","1","1","GY-521 MPU6050 socket","User module","GY-521 / MPU6050","RGB_Central:GY521_8Pin_Socket","Top","Hand","THT","8-way FHU socket + user MPU6050 module; AD0 grounded; 3V3 input subject to module verification"
+"J1","1","1","1","PH2 BAT","JST","B2B-PH-K-S(LF)(SN)","Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical","Top","Hand","THT","MANUAL INSTALL. RevE pin1=GND pin2=VBAT, photo-derived battery polarity; physically verify before fitting."
+"SW1","1","1","1","RUN / OFF","Akizuki supplier","SS-12D00G3","RGB_Central:SW_JS102011CQN_SPDT","Top","Hand","THT","Manual, 2=GPIO4, 3=GND, 1=NC; original hole pattern retained, real lever/body fit pending."

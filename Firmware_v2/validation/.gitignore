@@ -1,0 +1,6 @@
+*-build/
+*-sketch/
+working-sketch/
+host/
+downloads/
+*.log

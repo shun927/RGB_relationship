@@ -1,0 +1,334 @@
+red>green	red	red NORMAL BAT=4212mV 100% USB=5046mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=32s
+red>green	red	red NORMAL BAT=4214mV 100% USB=5041mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=34s
+red>green	red	red NORMAL BAT=4225mV 100% USB=5063mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=36s
+red>green	red	red NORMAL BAT=4218mV 100% USB=5041mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=38s
+red>green	red	red NORMAL BAT=4219mV 100% USB=5043mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=40s
+red>green	red	red NORMAL BAT=4221mV 100% USB=5063mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=42s
+red>green	red	red NORMAL BAT=4227mV 100% USB=5063mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=44s
+red>green	red	red NORMAL BAT=4226mV 100% USB=5065mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=46s
+red>green	red	red NORMAL BAT=4214mV 100% USB=5050mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=48s
+red>green	red	red NORMAL BAT=4216mV 100% USB=5065mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=50s
+red>green	red	red NORMAL BAT=4214mV 100% USB=5061mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=52s
+red>green	red	red NORMAL BAT=4217mV 100% USB=5059mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=54s
+red>green	red	red NORMAL BAT=4219mV 100% USB=5065mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=56s
+red>green	red	red NORMAL BAT=4222mV 100% USB=5047mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=58s
+red>green	red	red NORMAL BAT=4215mV 100% USB=5065mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=60s
+red>green	red	red NORMAL BAT=4218mV 100% USB=5065mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=62s
+red>green	red	red NORMAL BAT=4220mV 100% USB=5056mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=64s
+red>green	red	red NORMAL BAT=4217mV 100% USB=5062mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=66s
+red>green	red	red NORMAL BAT=4223mV 100% USB=5055mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=68s
+red>green	red	red NORMAL BAT=4225mV 100% USB=5045mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=70s
+red>green	red	red NORMAL BAT=4221mV 100% USB=5064mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=72s
+red>green	red	red NORMAL BAT=4223mV 100% USB=5046mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=74s
+red>green	red	red NORMAL BAT=4218mV 100% USB=5063mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=76s
+red>green	red	red NORMAL BAT=4227mV 100% USB=5048mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=78s
+red>green	red	red NORMAL BAT=4224mV 100% USB=5046mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=80s
+red>green	red	red NORMAL BAT=4222mV 100% USB=5063mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=82s
+red>green	red	red NORMAL BAT=4229mV 100% USB=5049mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=84s
+red>green	red	red NORMAL BAT=4226mV 100% USB=5061mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=86s
+red>green	red	red NORMAL BAT=4222mV 100% USB=5051mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=88s
+red>green	red	red NORMAL BAT=4225mV 100% USB=5064mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=90s
+red>green	red	red NORMAL BAT=4221mV 100% USB=5048mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=92s
+red>green	red	red NORMAL BAT=4228mV 100% USB=5057mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=94s
+red>green	red	red NORMAL BAT=4225mV 100% USB=5061mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=96s
+red>green	red	red NORMAL BAT=4224mV 100% USB=5061mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=98s
+red>green	red	red NORMAL BAT=4227mV 100% USB=5063mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=100s
+red>green	red	red NORMAL BAT=4221mV 100% USB=5054mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=102s
+red>green	red	red NORMAL BAT=4224mV 100% USB=5055mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=104s
+red>green	red	red NORMAL BAT=4224mV 100% USB=5057mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=106s
+red>green	red	red NORMAL BAT=4225mV 100% USB=5055mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=108s
+red>green	red	red NORMAL BAT=4226mV 100% USB=5058mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=FF0000 up=110s
+red>green	red	IRBAD n=3 at=-1 sym=1/2 0/165 [2,165] [1,151] [1,0]
+red>green	red	IRBAD n=20 at=-1 sym=1/2 0/94 [2,94] [1,15] [1,13] [4,29]
+red>green	red	IRBAD n=109 at=-1 sym=1/3 0/11 [3,11] [4,13] [1,13] [3,11]
+red>green	red	IRBAD n=77 at=-1 sym=1/1 0/15 [1,15] [2,15] [3,13] [1,15]
+red>green	red	red NORMAL BAT=4228mV 100% USB=5062mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=5 rgb=FF0000 up=112s
+red>green	red	IRBAD n=85 at=-1 sym=1/3 0/11 [3,11] [6,10] [4,13] [3,11]
+red>green	red	IRBAD n=18 at=-1 sym=1/1 0/27 [1,27] [5,11] [5,9] [6,10]
+red>green	red	IRBAD n=13 at=-1 sym=1/1 0/13 [1,13] [4,10] [6,11] [5,9]
+red>green	red	IRBAD n=11 at=-1 sym=1/5 0/11 [5,11] [5,9] [8,8] [10,5]
+red>green	red	IRBAD n=26 at=-1 sym=1/1 0/15 [1,15] [3,11] [3,13] [4,10]
+red>green	red	IRBAD n=33 at=-1 sym=1/3 0/13 [3,13] [3,27] [5,11] [5,11]
+red>green	red	red NORMAL BAT=4223mV 100% USB=5054mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=51 rgb=FF0000 up=114s
+red>green	red	IRBAD n=24 at=-1 sym=1/3 0/13 [3,13] [4,11] [3,26] [6,9]
+red>green	red	IRBAD n=29 at=-1 sym=1/2 0/13 [2,13] [3,13] [3,48] [3,13]
+red>green	red	red NORMAL BAT=4221mV 100% USB=5053mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=74 rgb=FF0000 up=116s
+red>green	red	red NORMAL BAT=4224mV 100% USB=5056mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=74 rgb=FF0000 up=118s
+red>green	red	IRBAD n=48 at=-1 sym=1/4 0/11 [4,11] [3,13] [3,13] [1,13]
+red>green	red	IRBAD n=67 at=-1 sym=1/4 0/11 [4,11] [3,13] [3,13] [1,13]
+red>green	red	IRBAD n=15 at=-1 sym=1/1 0/13 [1,13] [4,10] [6,9] [7,9]
+red>green	red	IRBAD n=8 at=-1 sym=1/3 0/11 [3,11] [5,9] [10,5] [9,6]
+red>green	red	red NORMAL BAT=4226mV 100% USB=5052mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=91 rgb=FF0000 up=120s
+red>green	red	red NORMAL BAT=4225mV 100% USB=5057mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=91 rgb=FF0000 up=122s
+red>green	red	IRBAD n=94 at=-1 sym=1/2 0/14 [2,14] [2,29] [3,13] [4,13]
+red>green	red	IRBAD n=57 at=-1 sym=1/1 0/13 [1,13] [1,13] [3,11] [4,10]
+red>green	red	IRBAD n=32 at=-1 sym=1/2 0/14 [2,14] [2,49] [2,12] [6,11]
+red>green	red	IRBAD n=18 at=-1 sym=1/4 0/13 [4,13] [3,11] [3,11] [5,9]
+red>green	red	red NORMAL BAT=4228mV 100% USB=5055mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=101 rgb=FF0000 up=124s
+red>green	red	IRBAD n=74 at=-1 sym=1/1 0/11 [1,11] [6,7] [7,7] [9,4]
+red>green	red	IRBAD n=13 at=-1 sym=1/5 0/11 [5,11] [5,9] [7,9] [9,5]
+red>green	red	IRBAD n=12 at=-1 sym=1/3 0/11 [3,11] [5,11] [5,9] [7,7]
+red>green	red	IRBAD n=14 at=-1 sym=1/5 0/11 [5,11] [7,9] [7,9] [7,7]
+red>green	red	IRBAD n=99 at=-1 sym=0/6 1/8 [6,8] [9725,8] [4,9923] [10346,4]
+red>green	red	IRBAD n=10 at=-1 sym=1/4 0/10 [4,10] [8,8] [8,7] [9,7]
+red>green	red	IRBAD n=9 at=-1 sym=1/4 0/12 [4,12] [4,11] [5,9] [7,7]
+red>green	red	IRBAD n=9 at=-1 sym=1/4 0/13 [4,13] [3,11] [7,7] [7,9]
+red>green	red	red NORMAL BAT=4224mV 100% USB=5060mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=132 rgb=FF0000 up=126s
+red>green	red	red NORMAL BAT=4224mV 100% USB=5057mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=132 rgb=FF0000 up=128s
+red>green	red	red NORMAL BAT=4223mV 100% USB=5057mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=132 rgb=FF0000 up=130s
+red>green	red	red NORMAL BAT=4223mV 100% USB=5056mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=132 rgb=FF0000 up=132s
+red>green	red	red NORMAL BAT=4224mV 100% USB=5058mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=132 rgb=FF0000 up=134s
+red>green	red	red NORMAL BAT=4223mV 100% USB=5055mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=132 rgb=FF0000 up=136s
+red>green	red	red NORMAL BAT=4224mV 100% USB=5059mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=132 rgb=FF0000 up=138s
+red>green	red	red NORMAL BAT=4226mV 100% USB=5066mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=132 rgb=FF0000 up=140s
+red>green	red	red NORMAL BAT=4224mV 100% USB=5056mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=132 rgb=FF0000 up=142s
+red>green	red	IRBAD n=19 at=-1 sym=1/2 0/15 [2,15] [1,13] [5,13] [3,9]
+red>green	red	IRBAD n=10 at=-1 sym=1/4 0/11 [4,11] [5,9] [6,8] [10,4]
+red>green	red	IRBAD n=8 at=-1 sym=1/5 0/11 [5,11] [6,10] [8,8] [8,7]
+red>green	red	IRBAD n=7 at=-1 sym=1/1 0/11 [1,11] [5,9] [6,9] [7,9]
+red>green	red	red NORMAL BAT=4229mV 100% USB=5056mV light=100% z=9.1 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=138 rgb=FF0000 up=144s
+red>green	red	IRBAD n=412 at=-1 sym=1/4 0/10 [4,10] [8,7] [9,6] [10,5]
+red>green	red	IRBAD n=20 at=-1 sym=1/3 0/15 [3,15] [1,13] [4,12] [5,10]
+red>green	red	IRBAD n=9 at=-1 sym=1/3 0/11 [3,11] [5,11] [6,8] [8,6]
+red>green	red	IRBAD n=10 at=-1 sym=1/6 0/11 [6,11] [5,9] [7,9] [8,6]
+red>green	red	IRBAD n=31 at=-1 sym=1/4 0/8 [4,8] [7,6] [5846,2] [13,2]
+red>green	red	red NORMAL BAT=4217mV 100% USB=5059mV light=100% z=11.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=146 rgb=FF0000 up=146s
+red>green	red	E rmt(legacy): RMT RX BUFFER FULL
+red>green	red	IRBAD n=134 at=-1 sym=1/2 0/13 [2,13] [3,31] [3,11] [5,11]
+red>green	red	IRBAD n=80 at=-1 sym=1/4 0/13 [4,13] [1,44] [4,11] [5,9]
+red>green	red	IRBAD n=80 at=-1 sym=1/1 0/13 [1,13] [4,10] [6,10] [6,10]
+red>green	red	red NORMAL BAT=4220mV 100% USB=5059mV light=100% z=10.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=149 rgb=FF0000 up=148s
+red>green	red	IRBAD n=67 at=-1 sym=1/3 0/11 [3,11] [5,11] [3,13] [5,11]
+red>green	red	red NORMAL BAT=4222mV 100% USB=5057mV light=100% z=10.0 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=150 rgb=FF0000 up=150s
+red>green	red	red NORMAL BAT=4220mV 100% USB=5060mV light=100% z=10.6 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=150 rgb=FF0000 up=152s
+red>green	red	red NORMAL BAT=4221mV 100% USB=5060mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=150 rgb=FF0000 up=154s
+red>green	red	red NORMAL BAT=4220mV 100% USB=5055mV light=100% z=10.1 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=150 rgb=FF0000 up=156s
+red>green	red	red NORMAL BAT=4224mV 100% USB=5059mV light=100% z=10.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=150 rgb=FF0000 up=158s
+red>green	green	green NORMAL BAT=4211mV 100% USB=5086mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=32s
+red>green	green	green NORMAL BAT=4212mV 100% USB=5085mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=34s
+red>green	green	green NORMAL BAT=4212mV 100% USB=5084mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=36s
+red>green	green	green NORMAL BAT=4208mV 100% USB=5083mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=38s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5091mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=40s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5090mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=42s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5087mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=44s
+red>green	green	green NORMAL BAT=4212mV 100% USB=5087mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=46s
+red>green	green	green NORMAL BAT=4208mV 100% USB=5089mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=48s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5087mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=50s
+red>green	green	green NORMAL BAT=4214mV 100% USB=5083mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=52s
+red>green	green	green NORMAL BAT=4210mV 100% USB=5084mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=54s
+red>green	green	green NORMAL BAT=4210mV 100% USB=5087mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=56s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5093mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=58s
+red>green	green	green NORMAL BAT=4212mV 100% USB=5086mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=60s
+red>green	green	green NORMAL BAT=4214mV 100% USB=5083mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=62s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5089mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=64s
+red>green	green	green NORMAL BAT=4212mV 100% USB=5090mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=66s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5089mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=68s
+red>green	green	green NORMAL BAT=4210mV 100% USB=5083mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=70s
+red>green	green	green NORMAL BAT=4214mV 100% USB=5089mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=72s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5089mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=74s
+red>green	green	green NORMAL BAT=4211mV 100% USB=5083mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=76s
+red>green	green	green NORMAL BAT=4214mV 100% USB=5091mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=78s
+red>green	green	green NORMAL BAT=4212mV 100% USB=5086mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=80s
+red>green	green	green NORMAL BAT=4212mV 100% USB=5083mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=82s
+red>green	green	green NORMAL BAT=4209mV 100% USB=5086mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=84s
+red>green	green	green NORMAL BAT=4212mV 100% USB=5086mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=86s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5089mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=88s
+red>green	green	green NORMAL BAT=4208mV 100% USB=5091mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=90s
+red>green	green	green NORMAL BAT=4211mV 100% USB=5083mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=92s
+red>green	green	green NORMAL BAT=4215mV 100% USB=5088mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=94s
+red>green	green	green NORMAL BAT=4211mV 100% USB=5086mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=96s
+red>green	green	green NORMAL BAT=4212mV 100% USB=5086mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=98s
+red>green	green	green NORMAL BAT=4214mV 100% USB=5090mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=100s
+red>green	green	green NORMAL BAT=4214mV 100% USB=5092mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=102s
+red>green	green	green NORMAL BAT=4214mV 100% USB=5087mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=104s
+red>green	green	green NORMAL BAT=4211mV 100% USB=5090mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=106s
+red>green	green	green NORMAL BAT=4211mV 100% USB=5086mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=108s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5088mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=110s
+red>green	green	green NORMAL BAT=4214mV 100% USB=5095mV light=100% z=9.6 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=112s
+red>green	green	green NORMAL BAT=4215mV 100% USB=5088mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=114s
+red>green	green	green NORMAL BAT=4210mV 100% USB=5088mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=116s
+red>green	green	green NORMAL BAT=4212mV 100% USB=5089mV light=100% z=8.7 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=118s
+red>green	green	green NORMAL BAT=4212mV 100% USB=5093mV light=100% z=9.0 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=120s
+red>green	green	green NORMAL BAT=4212mV 100% USB=5088mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=122s
+red>green	green	green NORMAL BAT=4215mV 100% USB=5092mV light=100% z=9.6 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=124s
+red>green	green	green NORMAL BAT=4214mV 100% USB=5088mV light=100% z=9.7 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=126s
+red>green	green	green NORMAL BAT=4216mV 100% USB=5089mV light=100% z=9.6 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=128s
+red>green	green	green NORMAL BAT=4215mV 100% USB=5091mV light=100% z=9.6 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=130s
+red>green	green	green NORMAL BAT=4215mV 100% USB=5089mV light=100% z=9.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=132s
+red>green	green	green NORMAL BAT=4217mV 100% USB=5089mV light=100% z=8.1 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=134s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5086mV light=100% z=9.1 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=136s
+red>green	green	green NORMAL BAT=4215mV 100% USB=5094mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=138s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5089mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=140s
+red>green	green	green NORMAL BAT=4217mV 100% USB=5089mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=142s
+red>green	green	green NORMAL BAT=4213mV 100% USB=5089mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=144s
+red>green	green	green NORMAL BAT=4219mV 100% USB=5091mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=146s
+red>green	green	green NORMAL BAT=4214mV 100% USB=5090mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=148s
+red>green	green	green NORMAL BAT=4214mV 100% USB=5091mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=150s
+red>green	green	green NORMAL BAT=4216mV 100% USB=5094mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=152s
+red>green	green	green NORMAL BAT=4217mV 100% USB=5090mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=154s
+red>green	green	green NORMAL BAT=4216mV 100% USB=5090mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=156s
+red>green	green	green NORMAL BAT=4214mV 100% USB=5091mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=158s
+red>green	red	red NORMAL BAT=4223mV 100% USB=5056mV light=100% z=8.0 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=150 rgb=FF0000 up=160s
+red>green	red	IRBAD n=294 at=-1 sym=1/2 0/10 [2,10] [7,9] [10,6] [9,5]
+red>green	red	IRBAD n=79 at=-1 sym=1/1 0/62 [1,62] [3,11] [5,12] [4,11]
+red>green	red	IRBAD n=69 at=-1 sym=1/3 0/59 [3,59] [4,12] [4,13] [1,344]
+red>green	red	IRBAD n=45 at=-1 sym=1/1 0/13 [1,13] [3,11] [3,11] [3,12]
+red>green	green	green NORMAL BAT=4217mV 100% USB=5091mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=160s
+red>green	red	red GIVING BAT=4224mV 100% USB=5060mV light=100% z=-8.2 IR=33%/38000Hz TX=3 RX=0 MIX=0 SELF=0 BAD=161 rgb=C20000 up=162s
+red>green	red	E rmt(legacy): RMT RX BUFFER FULL
+red>green	red	E rmt(legacy): RMT RX BUFFER FULL
+red>green	green	green NORMAL BAT=4211mV 100% USB=5091mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=162s
+red>green	red	IRBAD n=200 at=-1 sym=1/1 0/47 [1,47] [5,23] [4,24] [2,21]
+red>green	red	red GIVING BAT=4222mV 100% USB=5059mV light=100% z=-9.4 IR=33%/38000Hz TX=7 RX=0 MIX=0 SELF=0 BAD=162 rgb=5C0000 up=164s
+red>green	green	green NORMAL BAT=4216mV 100% USB=5090mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=164s
+red>green	red	red EMPTY BAT=4225mV 100% USB=5064mV light=100% z=-9.5 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=162 rgb=000000 up=166s
+red>green	red	IRBAD n=168 at=-1 sym=1/1 0/13 [1,13] [3,11] [4,29] [1,13]
+red>green	red	IRBAD n=100 at=-1 sym=1/3 0/11 [3,11] [6,11] [3,14] [4,12]
+red>green	red	IRBAD n=86 at=-1 sym=1/4 0/11 [4,11] [5,11] [4,12] [4,11]
+red>green	red	IRBAD n=71 at=-1 sym=1/1 0/12 [1,12] [4,11] [3,13] [3,27]
+red>green	red	IRBAD n=46 at=-1 sym=1/4 0/12 [4,12] [4,11] [2,13] [4,12]
+red>green	red	IRBAD n=46 at=-1 sym=1/2 0/12 [2,12] [3,43] [4,12] [4,10]
+red>green	red	IRBAD n=59 at=-1 sym=1/2 0/31 [2,31] [3,12] [5,10] [5,11]
+red>green	red	IRBAD n=49 at=-1 sym=1/3 0/57 [3,57] [4,10] [4,11] [4,10]
+red>green	green	green NORMAL BAT=4219mV 100% USB=5089mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=166s
+green>red	red	red NORMAL BAT=4221mV 100% USB=5055mV light=100% z=-9.4 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=222 rgb=FF0000 up=170s
+green>red	red	IRBAD n=240 at=-1 sym=1/1 0/12 [1,12] [5,45] [4,30] [6,9]
+green>red	red	IRBAD n=166 at=-1 sym=1/11 0/4 [11,4] [11,3] [12,5] [11,5]
+green>red	red	IRBAD n=16 at=-1 sym=1/2 0/11 [2,11] [5,11] [6,8] [7,7]
+green>red	red	IRBAD n=78 at=-1 sym=1/4 0/12 [4,12] [4,13] [5,11] [7,8]
+green>red	red	red NORMAL BAT=4222mV 100% USB=5054mV light=100% z=18.2 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=226 rgb=FF0000 up=172s
+green>red	red	IRBAD n=253 at=-1 sym=1/4 0/2 [4,2] [6104,4] [10,7] [7,10]
+green>red	red	IRBAD n=18 at=-1 sym=1/2 0/11 [2,11] [5,44] [5,8] [8,11]
+green>red	red	IRBAD n=66 at=-1 sym=1/2 0/60 [2,60] [3,13] [2,60] [4,11]
+green>red	red	E rmt(legacy): RMT RX BUFFER FULL
+green>red	red	E rmt(legacy): RMT RX BUFFER FULL
+green>red	red	red NORMAL BAT=4222mV 100% USB=5058mV light=100% z=10.1 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=229 rgb=FF0000 up=174s
+green>red	red	IRBAD n=1 at=-1 sym=0/7477 1/0 [7477,0]
+green>red	red	IRBAD n=29 at=-1 sym=0/12610 1/6 [12610,6] [7,7210] [11,3] [11,3]
+green>red	red	IRBAD n=16 at=-1 sym=1/5 0/11 [5,11] [6,13] [3,13] [5,11]
+green>red	red	IRBAD n=75 at=-1 sym=1/1 0/109 [1,109] [3,13] [3,13] [3,13]
+green>red	red	IRBAD n=57 at=-1 sym=1/3 0/13 [3,13] [3,11] [3,13] [3,11]
+green>red	red	IRBAD n=30 at=-1 sym=1/1 0/13 [1,13] [3,13] [4,12] [4,12]
+green>red	red	IRBAD n=16 at=-1 sym=1/3 0/11 [3,11] [3,13] [3,11] [4,10]
+green>red	red	IRBAD n=19 at=-1 sym=1/3 0/13 [3,13] [3,11] [5,11] [6,9]
+green>red	red	IRBAD n=37 at=-1 sym=1/1 0/47 [1,47] [1,13] [6,11] [5,11]
+green>red	red	red NORMAL BAT=4224mV 100% USB=5060mV light=100% z=10.2 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=249 rgb=FF0000 up=176s
+green>red	red	IRBAD n=4 at=-1 sym=1/3 0/13 [3,13] [1,147] [2,43] [1,0]
+green>red	red	IRBAD n=20 at=-1 sym=1/4 0/11 [4,11] [3,13] [3,11] [4,10]
+green>red	red	IRBAD n=16 at=-1 sym=1/3 0/13 [3,13] [3,13] [4,27] [6,8]
+green>red	red	IRBAD n=31 at=-1 sym=1/6 0/8 [6,8] [8,7] [9,5] [4945,4]
+green>red	red	red NORMAL BAT=4220mV 100% USB=5060mV light=100% z=10.1 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=253 rgb=FF0000 up=178s
+green>red	red	IRBAD n=437 at=-1 sym=1/5 0/7 [5,7] [5925,8] [6,12863] [7016,2]
+green>red	red	IRBAD n=23 at=-1 sym=1/1 0/12 [1,12] [3,115] [3,72] [3,12]
+green>red	red	IRBAD n=141 at=-1 sym=1/2 0/47 [2,47] [2,47] [4,11] [4,15]
+green>red	red	IRBAD n=155 at=-1 sym=1/4 0/11 [4,11] [4,10] [5,10] [5,10]
+green>red	red	red NORMAL BAT=4223mV 100% USB=5057mV light=100% z=10.4 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=259 rgb=FF0000 up=180s
+green>red	red	red NORMAL BAT=4218mV 100% USB=5061mV light=100% z=10.6 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=259 rgb=FF0000 up=182s
+green>red	red	red NORMAL BAT=4222mV 100% USB=5060mV light=100% z=10.0 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=259 rgb=FF0000 up=184s
+green>red	red	E rmt(legacy): RMT RX BUFFER FULL
+green>red	red	IRBAD n=24 at=-1 sym=1/4 0/12 [4,12] [5,10] [7,9] [9,7]
+green>red	red	IRBAD n=22 at=-1 sym=1/3 0/11 [3,11] [3,11] [5,11] [5,9]
+green>red	red	IRBAD n=20 at=-1 sym=1/6 0/9 [6,9] [7,7] [9,7] [11,5]
+green>red	red	IRBAD n=54 at=-1 sym=1/4 0/10 [4,10] [7,10] [7,7] [9,5]
+green>red	red	IRBAD n=254 at=-1 sym=1/3 0/10 [3,10] [6,7] [9,6] [4832,5]
+green>red	red	IRBAD n=6 at=-1 sym=1/5 0/9 [5,9] [7,7] [4882,5] [10,7]
+green>red	red	IRBAD n=4 at=-1 sym=1/6 0/9 [6,9] [4815,8] [6,9] [5,0]
+green>red	red	IRBAD n=7 at=-1 sym=1/4 0/10 [4,10] [8,7] [9,6] [4543,7]
+green>red	red	red NORMAL BAT=4224mV 100% USB=5053mV light=100% z=10.1 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=268 rgb=FF0000 up=186s
+green>red	red	IRBAD n=6 at=-1 sym=1/5 0/9 [5,9] [7,7] [4481,6] [8,9]
+green>red	red	IRBAD n=7 at=-1 sym=1/4 0/11 [4,11] [9,5] [11,5] [4420,5]
+green>red	red	IRBAD n=49 at=-1 sym=1/3 0/27 [3,27] [3,11] [4,12] [4,11]
+green>red	red	IRBAD n=46 at=-1 sym=1/3 0/13 [3,13] [4,12] [4,13] [3,11]
+green>red	red	IRBAD n=31 at=-1 sym=1/1 0/13 [1,13] [3,27] [4,13] [1,15]
+green>red	red	IRBAD n=28 at=-1 sym=1/4 0/11 [4,11] [7,7] [7,9] [7,9]
+green>red	red	IRBAD n=24 at=-1 sym=1/3 0/13 [3,13] [3,11] [3,11] [6,10]
+green>red	red	IRBAD n=33 at=-1 sym=1/1 0/13 [1,13] [4,14] [2,15] [3,13]
+green>red	red	red NORMAL BAT=4223mV 100% USB=5055mV light=100% z=10.1 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=296 rgb=FF0000 up=188s
+green>red	red	IRBAD n=22 at=-1 sym=1/4 0/10 [4,10] [6,9] [7,9] [5,9]
+green>red	red	IRBAD n=32 at=-1 sym=1/4 0/29 [4,29] [3,13] [3,13] [5,11]
+green>red	red	IRBAD n=7 at=-1 sym=1/3 0/11 [3,11] [10,6] [12,3] [4937,4]
+green>red	red	red NORMAL BAT=4224mV 100% USB=5054mV light=100% z=10.1 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=311 rgb=FF0000 up=190s
+green>red	red	IRBAD n=173 at=-1 sym=1/7 0/7 [7,7] [7,5] [4953,5] [9,7]
+green>red	red	IRBAD n=5 at=-1 sym=1/5 0/9 [5,9] [7,9] [4845,5] [10,8]
+green>red	red	IRBAD n=4 at=-1 sym=1/9 0/5 [9,5] [4771,4] [10,11] [5,0]
+green>red	red	IRBAD n=5 at=-1 sym=1/4 0/10 [4,10] [5,9] [9,7] [4723,9]
+green>red	red	IRBAD n=7 at=-1 sym=1/8 0/8 [8,8] [9,7] [10,8] [3122,5]
+green>red	red	IRBAD n=9 at=-1 sym=1/3 0/11 [3,11] [5,9] [5,9] [7,7]
+green>red	red	IRBAD n=10 at=-1 sym=1/3 0/11 [3,11] [5,11] [7,9] [8,6]
+green>red	red	IRBAD n=9 at=-1 sym=1/3 0/11 [3,11] [5,11] [5,7] [8,8]
+green>red	red	IRBAD n=7 at=-1 sym=1/6 0/10 [6,10] [4,10] [7,8] [9,4]
+green>red	red	IRBAD n=9 at=-1 sym=1/7 0/11 [7,11] [5,11] [8,6] [10,6]
+green>red	red	red NORMAL BAT=4225mV 100% USB=5062mV light=100% z=10.0 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=401 rgb=FF0000 up=192s
+green>red	red	IRBAD n=8 at=-1 sym=1/5 0/9 [5,9] [5,9] [7,9] [5,9]
+green>red	red	IRBAD n=10 at=-1 sym=1/5 0/11 [5,11] [5,11] [6,8] [10,6]
+green>red	red	IRBAD n=10 at=-1 sym=1/4 0/9 [4,9] [7,10] [8,8] [9,7]
+green>red	red	IRBAD n=10 at=-1 sym=1/6 0/9 [6,9] [7,7] [7,9] [7,7]
+green>red	red	IRBAD n=15 at=-1 sym=1/3 0/11 [3,11] [5,11] [5,9] [10,7]
+green>red	red	IRBAD n=12 at=-1 sym=1/3 0/11 [3,11] [5,11] [5,7] [10,6]
+green>red	red	IRBAD n=16 at=-1 sym=1/7 0/9 [7,9] [4,9] [1715,4] [10,6]
+green>red	red	IRBAD n=32 at=-1 sym=1/4 0/28 [4,28] [4,13] [5,11] [5,11]
+green>red	red	red NORMAL BAT=4220mV 100% USB=5055mV light=100% z=10.0 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=501 rgb=FF0000 up=194s
+green>red	red	IRBAD n=24 at=-1 sym=1/5 0/10 [5,10] [4,11] [5,9] [5,9]
+green>red	red	IRBAD n=28 at=-1 sym=1/3 0/29 [3,29] [5,9] [7,9] [8,8]
+green>red	red	IRBAD n=25 at=-1 sym=1/1 0/30 [1,30] [5,13] [4,13] [5,10]
+green>red	red	IRBAD n=20 at=-1 sym=1/3 0/11 [3,11] [5,9] [5,9] [9,5]
+green>red	red	IRBAD n=24 at=-1 sym=1/3 0/29 [3,29] [5,10] [6,10] [7,7]
+green>red	red	IRBAD n=25 at=-1 sym=1/3 0/13 [3,13] [2,13] [4,25] [7,9]
+green>red	green	green NORMAL BAT=4215mV 100% USB=5088mV light=100% z=9.2 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=170s
+green>red	green	green NORMAL BAT=4216mV 100% USB=5088mV light=100% z=9.3 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=172s
+green>red	green	green NORMAL BAT=4215mV 100% USB=5090mV light=100% z=8.6 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=174s
+green>red	green	green NORMAL BAT=4216mV 100% USB=5086mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=176s
+green>red	green	green NORMAL BAT=4214mV 100% USB=5092mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=178s
+green>red	green	green NORMAL BAT=4218mV 100% USB=5093mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=180s
+green>red	green	green NORMAL BAT=4212mV 100% USB=5088mV light=100% z=9.8 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=182s
+green>red	green	green NORMAL BAT=4213mV 100% USB=5093mV light=100% z=7.0 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=184s
+green>red	green	green NORMAL BAT=4216mV 100% USB=5091mV light=100% z=0.7 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=186s
+green>red	green	green NORMAL BAT=4209mV 100% USB=5090mV light=100% z=9.6 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=188s
+green>red	green	green NORMAL BAT=4209mV 100% USB=5086mV light=100% z=9.4 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=190s
+green>red	green	green NORMAL BAT=4207mV 100% USB=5085mV light=100% z=9.5 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=192s
+green>red	green	green NORMAL BAT=4209mV 100% USB=5088mV light=100% z=9.8 IR=33%/38000Hz TX=0 RX=0 MIX=0 SELF=0 BAD=0 rgb=00FF00 up=194s
+green>red	red	red NORMAL BAT=4224mV 100% USB=5057mV light=100% z=10.0 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=590 rgb=FF0000 up=196s
+green>red	red	IRBAD n=60 at=-1 sym=1/4 0/12 [4,12] [4,11] [5,11] [3,13]
+green>red	red	IRBAD n=63 at=-1 sym=1/3 0/11 [3,11] [5,11] [3,11] [6,11]
+green>red	red	IRBAD n=67 at=-1 sym=1/3 0/13 [3,13] [3,12] [5,11] [5,11]
+green>red	red	IRBAD n=23 at=-1 sym=1/4 0/11 [4,11] [5,11] [3,11] [5,9]
+green>red	red	IRBAD n=31 at=-1 sym=1/4 0/12 [4,12] [4,13] [5,11] [5,11]
+green>red	red	IRBAD n=29 at=-1 sym=1/3 0/11 [3,11] [3,13] [3,11] [3,11]
+green>red	red	IRBAD n=31 at=-1 sym=1/4 0/13 [4,13] [5,11] [5,9] [7,9]
+green>red	red	IRBAD n=29 at=-1 sym=1/3 0/13 [3,13] [3,11] [5,9] [5,11]
+green>red	green	green GIVING BAT=4211mV 100% USB=5088mV light=100% z=-10.1 IR=33%/38000Hz TX=2 RX=0 MIX=0 SELF=0 BAD=0 rgb=00E400 up=196s
+green>red	red	IRBAD n=14 at=-1 sym=1/4 0/10 [4,10] [4,10] [6,9] [7,7]
+green>red	red	IRBAD n=26 at=-1 sym=1/1 0/13 [1,13] [5,11] [6,10] [6,10]
+green>red	red	red NORMAL BAT=4224mV 100% USB=5058mV light=100% z=10.0 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=660 rgb=FF0000 up=198s
+green>red	red	IRBAD n=18 at=-1 sym=1/3 0/11 [3,11] [5,9] [8,8] [8,5]
+green>red	red	IRBAD n=21 at=-1 sym=1/3 0/13 [3,13] [6,10] [6,9] [7,9]
+green>red	red	IRBAD n=4 at=-1 sym=1/3 0/11 [3,11] [7,9] [10,4] [4648,0]
+green>red	red	IRBAD n=4 at=-1 sym=1/5 0/9 [5,9] [7,5] [4659,9] [6,0]
+green>red	red	IRBAD n=5 at=-1 sym=1/3 0/11 [3,11] [8,6] [12,4] [4650,9]
+green>red	red	IRBAD n=5 at=-1 sym=1/6 0/6 [6,6] [10,4] [4646,7] [5,9]
+green>red	green	green GIVING BAT=4212mV 100% USB=5093mV light=100% z=-9.8 IR=33%/38000Hz TX=6 RX=0 MIX=0 SELF=0 BAD=0 rgb=007E00 up=198s
+green>red	red	IRBAD n=14 at=-1 sym=1/3 0/13 [3,13] [2,10] [6,10] [6,9]
+green>red	red	IRBAD n=16 at=-1 sym=1/3 0/13 [3,13] [5,10] [7,9] [7,9]
+green>red	red	red NORMAL BAT=4224mV 100% USB=5056mV light=100% z=10.0 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=760 rgb=FF0000 up=200s
+green>red	red	IRBAD n=13 at=-1 sym=1/1 0/29 [1,29] [3,11] [6,8] [8,7]
+green>red	red	IRBAD n=17 at=-1 sym=1/3 0/13 [3,13] [3,11] [6,10] [6,10]
+green>red	red	IRBAD n=15 at=-1 sym=1/2 0/13 [2,13] [3,13] [5,11] [5,11]
+green>red	red	IRBAD n=13 at=-1 sym=1/3 0/11 [3,11] [5,9] [6,8] [8,7]
+green>red	red	IRBAD n=16 at=-1 sym=1/1 0/15 [1,15] [2,12] [6,10] [6,11]
+green>red	red	IRBAD n=12 at=-1 sym=1/4 0/11 [4,11] [5,11] [5,9] [7,7]
+green>red	green	green GIVING BAT=4210mV 100% USB=5094mV light=100% z=-10.1 IR=33%/38000Hz TX=10 RX=0 MIX=0 SELF=0 BAD=0 rgb=001800 up=200s
+green>red	red	IRBAD n=11 at=-1 sym=1/3 0/9 [3,9] [6,10] [6,8] [6,9]
+green>red	red	IRBAD n=15 at=-1 sym=1/3 0/13 [3,13] [5,11] [5,9] [7,11]
+green>red	red	red NORMAL BAT=4227mV 100% USB=5058mV light=100% z=10.1 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=860 rgb=FF0000 up=202s
+green>red	red	IRBAD n=12 at=-1 sym=1/3 0/11 [3,11] [3,11] [5,9] [7,7]
+green>red	red	IRBAD n=13 at=-1 sym=1/1 0/11 [1,11] [5,11] [7,7] [9,7]
+green>red	red	IRBAD n=5 at=-1 sym=1/5 0/11 [5,11] [7,7] [11,5] [4728,10]
+green>red	red	IRBAD n=5 at=-1 sym=1/3 0/11 [3,11] [5,9] [4744,6] [7,9]
+green>red	red	IRBAD n=4 at=-1 sym=1/3 0/11 [3,11] [8,8] [4751,7] [7,0]
+green>red	red	IRBAD n=5 at=-1 sym=1/4 0/10 [4,10] [5,7] [4742,9] [6,9]
+green>red	green	green EMPTY BAT=4212mV 100% USB=5089mV light=100% z=-10.2 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=0 rgb=000000 up=202s
+green>red	red	IRBAD n=13 at=-1 sym=1/5 0/9 [5,9] [5,11] [5,7] [8,8]
+green>red	red	IRBAD n=16 at=-1 sym=1/3 0/13 [3,13] [3,15] [3,11] [5,11]
+green>red	red	red NORMAL BAT=4225mV 100% USB=5058mV light=100% z=10.1 IR=33%/38000Hz TX=11 RX=0 MIX=0 SELF=0 BAD=960 rgb=FF0000 up=204s
+green>red	red	IRBAD n=12 at=-1 sym=1/5 0/11 [5,11] [5,9] [7,7] [10,6]
+green>red	red	IRBAD n=11 at=-1 sym=1/1 0/13 [1,13] [3,29] [5,9] [8,8]

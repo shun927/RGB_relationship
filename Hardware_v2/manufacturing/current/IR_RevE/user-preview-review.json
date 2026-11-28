@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-07",
+  "board": "IR RevE",
+  "source": "user screenshots 09:51-09:52",
+  "BOM_matches": {
+    "C1": "C49678",
+    "R1": "C17604",
+    "R4": "C17408"
+  },
+  "all_basic": true,
+  "all_bottom": true,
+  "visual_placement_matches_native": true,
+  "top_factory_parts": 0,
+  "quote_USD": 13.99,
+  "PCB_USD": 3.1,
+  "PCBA_USD": 10.89,
+  "old_double_sided_USD": 77.13,
+  "completed_quantity_not_shown": true,
+  "shipping_tax_not_confirmed": true,
+  "manufacturing_release": false
+}

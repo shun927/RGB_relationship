@@ -1,0 +1,10 @@
+// Cloudflare Workers static site for the panel (2026-10-28): https://rgb-orb-panel.sk42.workers.dev
+// Deploy from this folder with: npx wrangler@4 deploy
+// Only index.html is published (.assetsignore); preview URLs stay off so old versions are not reachable.
+{
+  "name": "rgb-orb-panel",
+  "compatibility_date": "2026-10-23",
+  "assets": { "directory": "." },
+  "workers_dev": true,
+  "preview_urls": false
+}

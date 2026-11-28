@@ -1,0 +1,6 @@
+﻿"Reference","Quantity_per_board","Boards_per_device","Quantity_per_device","Value","Manufacturer","MPN","Footprint","Side","Assembly_owner","Technology","Notes"
+"D1","1","1","1","OSI5FU3A11C","OptoSupply","OSI5FU3A11C","RGBIR:TX_D3_FORMED_P2.54","Top","Hand","THT","Hand-form and solder on FRONT. Long anode to PCB2; cathode to PCB1."
+"U1","1","1","1","TSOP38238","Vishay","TSOP38238","RGBIR:RX_TSOP38238_FORMED_P2.54","Bottom","Hand","THT","Hand-form and insert from BACK. OUT=1 GND=2 VS=3. See assembly drawing."
+"R1","1","1","1","2k 1% 0805","Yageo","RC0805FR-072KL","Resistor_SMD:R_0805_2012Metric","Bottom","Hand","SMT","Manual on BOTTOM; bare PCB order, 0805. No factory assembly."
+"R4","1","1","1","100R 1% 0805","Yageo","RC0805FR-07100RL","Resistor_SMD:R_0805_2012Metric","Bottom","Hand","SMT","Manual on BOTTOM; bare PCB order, 0805. No factory assembly."
+"C1","1","1","1","100nF X7R 50V 0805","Yageo","CC0805KRX7R9BB104","Capacitor_SMD:C_0805_2012Metric","Bottom","Hand","SMT","Manual on BOTTOM; bare PCB order, 0805. No factory assembly."

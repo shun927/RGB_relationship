@@ -1,0 +1,31 @@
+{
+  "revision": "LED RevG",
+  "cap": "100nF / 50V X7R / 0805, CC0805KRX7R9BB104",
+  "source": "Akizuki WS2812B-V6 V1.5 page5",
+  "source_url": "https://akizukidenshi.com/goodsaffix/WS2812B-V6.pdf",
+  "DRC_violations": 0,
+  "ERC_violations": 0,
+  "unconnected": 0,
+  "schematic_parity_violations": 0,
+  "all_old_interface_pads_unchanged": true,
+  "LED_parts_per_board": 4,
+  "LED_parts_per_device": 32,
+  "device_total_parts": 56,
+  "factory": 15,
+  "hand": 41,
+  "assembly": "bare PCB, ALL hand solder",
+  "PCB_mm": [
+    20,
+    18,
+    1.6
+  ],
+  "physical_test_done": false,
+  "Fusion_v35_has_new_cap_model": false,
+  "order_submitted": false,
+  "sources_sha256": {
+    "rgb-led-ph3-revg.kicad_pcb": "2bdc27b47835705ddb42786f00b4b71a0f00561931d0191a49977c0ad3c0bc9b",
+    "rgb-led-ph3-revg.kicad_pro": "b6d68c7769ee2a41de4bd6a35c06a5cb934b4effd8a3cc6d395f9f1b22da99d3",
+    "rgb-led-ph3-revg.kicad_sch": "c342e357653559e2b32e82adf03d0706c8974c375767a6f8f3782f0a247a25bf"
+  },
+  "scope_updated": "2026-10-08 Central RevG adds C3; LED source geometry unchanged"
+}

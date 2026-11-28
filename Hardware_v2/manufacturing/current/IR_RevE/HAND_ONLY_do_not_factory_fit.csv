@@ -1,0 +1,3 @@
+﻿Reference,Quantity_per_board,Boards_per_device,Quantity_per_device,Value,Manufacturer,MPN,Footprint,Side,Assembly_owner,Technology,Notes
+D1,1,1,1,OSI5FU3A11C,OptoSupply,OSI5FU3A11C,RGBIR:TX_D3_FORMED_P2.54,Top,Hand,THT,Hand-form and solder on FRONT. Long anode to PCB2; cathode to PCB1.
+U1,1,1,1,TSOP38238,Vishay,TSOP38238,RGBIR:RX_TSOP38238_FORMED_P2.54,Bottom,Hand,THT,Hand-form and insert from BACK. OUT=1 GND=2 VS=3. See assembly drawing.

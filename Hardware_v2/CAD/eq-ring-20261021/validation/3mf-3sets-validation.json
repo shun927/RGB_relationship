@@ -1,0 +1,168 @@
+[
+ {
+  "output": "RGB_EQ_RING_3SETS_ALL_PARTS_3PLATES_Ender3V3_eSUN_PLA_Basic.3mf",
+  "source": "RGB_EQ_RING_6_PARTS_Ender3V3_eSUN_PLA_Basic_ONE_PLATE.3mf",
+  "plates": [
+   {
+    "plate": "1",
+    "objects_centre_on_plate_mm": [
+     [
+      "EQ_FRAME_RING_HUB",
+      62.0,
+      75.0
+     ],
+     [
+      "EQ_CENTRAL_CASE",
+      168.0,
+      55.0
+     ],
+     [
+      "SELECTED_KEYED_SEAT_DEEP_IR_MOUNT",
+      140.0,
+      128.0
+     ],
+     [
+      "IR_SLIDE_CLIP",
+      190.0,
+      128.0
+     ],
+     [
+      "ORDERED_IR_PORT_MASK_TX4p4_RX6p2",
+      140.0,
+      175.0
+     ],
+     [
+      "IR_SPACER_RELIEVED_FOR_C1",
+      190.0,
+      175.0
+     ]
+    ]
+   },
+   {
+    "plate": "2",
+    "objects_centre_on_plate_mm": [
+     [
+      "EQ_FRAME_RING_HUB_set2",
+      62.0,
+      75.0
+     ],
+     [
+      "EQ_CENTRAL_CASE_set2",
+      168.0,
+      55.0
+     ],
+     [
+      "SELECTED_KEYED_SEAT_DEEP_IR_MOUNT_set2",
+      140.0,
+      128.0
+     ],
+     [
+      "IR_SLIDE_CLIP_set2",
+      190.0,
+      128.0
+     ],
+     [
+      "ORDERED_IR_PORT_MASK_TX4p4_RX6p2_set2",
+      140.0,
+      175.0
+     ],
+     [
+      "IR_SPACER_RELIEVED_FOR_C1_set2",
+      190.0,
+      175.0
+     ]
+    ]
+   },
+   {
+    "plate": "3",
+    "objects_centre_on_plate_mm": [
+     [
+      "EQ_FRAME_RING_HUB_set3",
+      62.0,
+      75.0
+     ],
+     [
+      "EQ_CENTRAL_CASE_set3",
+      168.0,
+      55.0
+     ],
+     [
+      "SELECTED_KEYED_SEAT_DEEP_IR_MOUNT_set3",
+      140.0,
+      128.0
+     ],
+     [
+      "IR_SLIDE_CLIP_set3",
+      190.0,
+      128.0
+     ],
+     [
+      "ORDERED_IR_PORT_MASK_TX4p4_RX6p2_set3",
+      140.0,
+      175.0
+     ],
+     [
+      "IR_SPACER_RELIEVED_FOR_C1_set3",
+      190.0,
+      175.0
+     ]
+    ]
+   }
+  ],
+  "plate_origin_rule": "stride bed*1.2, 2 columns",
+  "sha256": "0c30dd1e59e4aae02a1abaf6a02085b16f4f69f0347b8cc54a1e49853198676a"
+ },
+ {
+  "output": "RGB_EQ_RING_3SETS_3PLATES_Ender3V3_eSUN_PLA_Basic.3mf",
+  "source": "RGB_EQ_RING_NEW_2_PARTS_Ender3V3_eSUN_PLA_Basic.3mf",
+  "plates": [
+   {
+    "plate": "1",
+    "objects_centre_on_plate_mm": [
+     [
+      "EQ_FRAME_RING_HUB",
+      70.0,
+      110.0
+     ],
+     [
+      "EQ_CENTRAL_CASE",
+      168.0,
+      110.0
+     ]
+    ]
+   },
+   {
+    "plate": "2",
+    "objects_centre_on_plate_mm": [
+     [
+      "EQ_FRAME_RING_HUB_set2",
+      70.0,
+      110.0
+     ],
+     [
+      "EQ_CENTRAL_CASE_set2",
+      168.0,
+      110.0
+     ]
+    ]
+   },
+   {
+    "plate": "3",
+    "objects_centre_on_plate_mm": [
+     [
+      "EQ_FRAME_RING_HUB_set3",
+      70.0,
+      110.0
+     ],
+     [
+      "EQ_CENTRAL_CASE_set3",
+      168.0,
+      110.0
+     ]
+    ]
+   }
+  ],
+  "plate_origin_rule": "stride bed*1.2, 2 columns",
+  "sha256": "85a69e64f4cad153cf1502aaa461f52fd333756767e20d6d28968795126839b1"
+ }
+]

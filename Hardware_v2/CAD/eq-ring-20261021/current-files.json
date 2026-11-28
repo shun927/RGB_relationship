@@ -1,0 +1,103 @@
+{
+ "date": "2026-10-31",
+ "Fusion_document": "rgb-ph3-chain-8-eq-ring",
+ "Fusion_version": 46,
+ "readback_relative_to_CAD": "eq-ring-20261021/fusion_readback.json",
+ "files": [
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/rgb-ph3-chain-8-eq-ring_v46.f3d",
+   "role": "Fusion archive of the saved v46 design (clip seat with thick columns, flush ears, nut ribs; 2.5 mm compact clip; clip variants in 99_IR_CLIP_VARIANTS)",
+   "sha256": "0f08004f18f6eff0df8c50ea7348e8dfe3421504b734b83118d1aa7959a7ae1e"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/stl/EQ_FRAME_RING_HUB.stl",
+   "role": "frame v2 (ring hugs the smaller case, 8 LED seats at 45 deg on r 50.3, tilt +-60 deg, legs to the ring corners, hub unchanged)",
+   "sha256": "0c37f9db0b2a1d19ef7b70eb83d9c349e8aafdaeb854de00223c19020ad35387"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/stl/EQ_CENTRAL_CASE.stl",
+   "role": "central case v2 (PCB recessed, -X lips, +X shelves on 45 deg gussets with SHNS pockets open on top, battery-lead channel)",
+   "sha256": "50c1812c45243a1e861d70c0db01024fe94a51f3871648ed3c595e87ebe70fd7"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/stl/SELECTED_KEYED_SEAT_DEEP_IR_MOUNT.stl",
+   "role": "IR seat with the clip window, thick columns/stubs, full-width flush ears, 0.15 mm nut ribs (v46)",
+   "sha256": "38e0020f6fa98d9ff9f67e0cab8aa9330065446157f99d6e486cac015c2514f4"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/stl/ORDERED_IR_PORT_MASK_TX4p4_RX6p2.stl",
+   "role": "IR port mask (hole D21); below the seat ring a plain key-profile neck with one clip groove z 70.5..73.5, no threads (v34)",
+   "sha256": "8596ee469d5b34e50561709d1488cbf0857b28b08d0b93a0d844718d3bd62ea0"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/print/RGB_EQ_RING_6_PARTS_Ender3V3_eSUN_PLA_Basic_ONE_PLATE.3mf",
+   "role": "print project, all 6 parts",
+   "sha256": "9d47253dc5200e631533374c8acf5715a5cea668447038088378045be9f01d92"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/print/RGB_EQ_RING_NEW_2_PARTS_Ender3V3_eSUN_PLA_Basic.3mf",
+   "role": "print project, frame + case",
+   "sha256": "e8987412982f9cf1aad62ce7288da72240ac1e494598c3af6b4b7fdb5cf8c6b3"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/print/RGB_EQ_RING_3SETS_ALL_PARTS_3PLATES_Ender3V3_eSUN_PLA_Basic.3mf",
+   "role": "3 sets, all 6 printed parts of one orb per plate, 3 plates (package_eq_3sets.py)",
+   "sha256": "0c30dd1e59e4aae02a1abaf6a02085b16f4f69f0347b8cc54a1e49853198676a"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/print/RGB_EQ_RING_3SETS_3PLATES_Ender3V3_eSUN_PLA_Basic.3mf",
+   "role": "3 sets (frame + case) on 3 plates, made by package_eq_3sets.py",
+   "sha256": "85a69e64f4cad153cf1502aaa461f52fd333756767e20d6d28968795126839b1"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/print/RGB_EQ_RING_IR_PARTS_x3_Ender3V3_eSUN_PLA_Basic.3mf",
+   "role": "print project, v46 IR seat + port mask x3 + clips 2.5/2.6/2.7 x3",
+   "sha256": "dbd9b97f56b6576c6a163f3df81b2bfb7009d60d305ab37e5fa8b4a70627cdf6"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/print/RGB_EQ_RING_REMAINING_IR_PARTS_x3_Ender3V3_eSUN_PLA_Basic.3mf",
+   "role": "remaining parts x3: IR seat, port mask, IR spacer, clips 2.5/2.6/2.7 (v46)",
+   "sha256": "19d21276ae1638930d6e9847c4e0fcb70d6879fd4a66c66a872cea4dd5be7e70"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/print/RGB_EQ_RING_TEST_FIT_FRAME_IR_Ender3V3_eSUN_PLA_Basic.3mf",
+   "role": "test fit: frame + IR seat + port mask + clips 2.5/2.6/2.7 (v46)",
+   "sha256": "ba8e6a6fb092443e012a4e94b6209ecce0652f06d95e28148292f6c50bb8c0ed"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/stl/IR_SLIDE_CLIP.stl",
+   "role": "IR slide clip 2.5 mm, compact rounded (v39 shape), assembly clip (v46)",
+   "sha256": "17b8248465580fb18510e09d004040192ed000c5e8895a58455d4a6ad5cc7aac"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/stl/IR_SLIDE_CLIP_T2p5.stl",
+   "role": "clip 2.5 mm, 2 dimples",
+   "sha256": "e9efe27ec1cf35261b979556f602b5b43a4f76a3f8d25f584f265ad4ff0f8efa"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/stl/IR_SLIDE_CLIP_T2p6.stl",
+   "role": "clip 2.6 mm, 3 dimples",
+   "sha256": "40bc7874470729b90b5d962e34de35433ddf7303e88800738f880bcbe275bdc1"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/stl/IR_SLIDE_CLIP_T2p7.stl",
+   "role": "clip 2.7 mm, 4 dimples",
+   "sha256": "43ad4eacc2bbbb8f1a6f3d52eec675c09721899daac88ecf08a22de070d6463a"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/print/RGB_EQ_RING_IR_SEAT_CLIPS_x3_Ender3V3_eSUN_PLA_Basic.3mf",
+   "role": "IR seat x3 + clips 2.5/2.6/2.7 x3 (v46), strong settings: 100% infill, 6 walls, 225C, fan 50-60%",
+   "sha256": "ef3b250cc98ba300b58efb5e64e7c7a462c8c99823a0e7a2d0d6440138cb95cd"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/print/RGB_EQ_RING_1SET_ALL_PARTS_Ender3V3_eSUN_PLA_Basic.3mf",
+   "role": "one complete orb (v46): frame, case, IR seat, port mask, IR spacer, clips 2.5/2.6/2.7",
+   "sha256": "6d07bf3f0b4b3483c3a3bdb6c68ab5f47682003eca94f5c7efd456772b5b6f86"
+  },
+  {
+   "path_relative_to_CAD": "eq-ring-20261021/print/RGB_EQ_RING_IR_SEAT_x2_CLIPS_3TYPES_Ender3V3_eSUN_PLA_Basic.3mf",
+   "role": "IR seat x2 + clips 2.5/2.6/2.7 x1 (v46), strong settings: 100% infill, 6 walls, 225C, fan 50-60%",
+   "sha256": "3d60bfa4198e0b8d9969f28edd017a63c90b59fc5c4f33af359043334fbb102a"
+  }
+ ]
+}

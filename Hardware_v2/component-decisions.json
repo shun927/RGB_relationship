@@ -1,0 +1,114 @@
+{
+  "date": "2026-10-05",
+  "approved_models": {
+    "MCU": "Seeed XIAO ESP32-S3",
+    "IMU": "LSM6DS3TR-C",
+    "IR_TX": "OSI5FU3A11C",
+    "IR_RX": "TSOP38238",
+    "RGB_LED": "WS2812B-V6 5050 C52917433"
+  },
+  "IR_series_resistor_ohm": 2000,
+  "battery": "Protected 1S LiPo, approx 2000mAh, max 56 x 34.5 x 10.3mm",
+  "not_physical_test_approval": true,
+  "battery_direct_connection_and_removed_drivers": "Applied to central RevD and IR RevC; native checks and all-pad audit passed, physical tests pending",
+  "review": "PASSIVES_AND_BAT_SERVICE_REVIEW.md",
+  "current_electrical_revisions": {
+    "central": "revE",
+    "IR": "revD",
+    "LED": "revE"
+  },
+  "R9_ohm": 4700,
+  "IR_TX_model_change": {
+    "previous": "OSI5LA5113A",
+    "new": "OSI5FU3A11C",
+    "body_diameter_mm": 3,
+    "wavelength_nm": 940,
+    "full_half_intensity_angle_deg": 15,
+    "lead_pitch_mm": 2.54,
+    "series_resistor_ohm": 2000,
+    "CAD_body_and_holder_update_done": true,
+    "CAD_saved_version": 33,
+    "CAD_review": "CAD/no-tx-support-20261005/README.md",
+    "printed_TX_support_omitted_at_user_request": true,
+    "physical_range_test_done": false
+  },
+  "power_switch_validation": {
+    "implemented": true,
+    "software_mock_tests_passed": true,
+    "Arduino_ESP32_3_3_2_full_build_passed": true,
+    "physical_test_done": false,
+    "manufacturing_release": false,
+    "review": "power-switch-review/README.md",
+    "USB_and_battery_dividers_retained": true,
+    "first_USB_physical_sleep_wake_passed": true,
+    "first_USB_physical_test_date": "2026-10-06",
+    "observed_USB_sleep_wake_cycles": 1,
+    "physical_USB_report": "power-switch-review/physical-usb-test-20261006.md",
+    "USB_repeated_sleep_wake_user_reported_pass": true,
+    "USB_repeated_test_requested_cycles": 20,
+    "USB_OFF_boot_user_reported_pass": true
+  },
+  "LED_compact_revision": {
+    "date": "2026-10-06",
+    "PCB_mm": [
+      20,
+      18,
+      1.6
+    ],
+    "hole_centres_mm": [
+      [
+        -7,
+        -6
+      ],
+      [
+        7,
+        -6
+      ],
+      [
+        -7,
+        6
+      ],
+      [
+        7,
+        6
+      ]
+    ],
+    "PH_pad_rows_y_mm": [
+      -6,
+      6
+    ],
+    "parts_per_board": 3,
+    "native_checks_passed": true,
+    "physical_test_done": false,
+    "manufacturing_release": false,
+    "review": "led_module/revD/README.md",
+    "CAD_saved_version": 34,
+    "CAD_review": "CAD/compact-led-20261006/README.md",
+    "CAD_nominal_service_checks_passed": true,
+    "frame_perimeter_retained": true
+  },
+  "assembly_scope": {
+    "factory_components_per_device": 47,
+    "hand_components_per_device": 4,
+    "hand_components": {
+      "central": [
+        "U1",
+        "J1"
+      ],
+      "IR": [
+        "D1",
+        "U1"
+      ],
+      "LED": []
+    },
+    "wire_and_header_work_extra": true,
+    "review": "ASSEMBLY_SCOPE.md",
+    "factory_acceptance_pending": true
+  },
+  "battery_J1_pins": {
+    "1": "GND",
+    "2": "VBAT",
+    "basis": "User battery photo + JST numbering; physical measurement pending before manual PH2 installation"
+  },
+  "preorder_corrections_review": "validation/preorder-fixes-20261006/README.md"
+}

@@ -1,5 +1,62 @@
+# ===== Editor / tools =====
 .pio
 .vscode/.browse.c_cpp.db*
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/ipch
+.diy
+__pycache__/
+*.pyc
+
+# Cloudflare Wrangler cache (holds the account id)
+.wrangler/
+
+# KiCad local/backup files
+*-backups/
+fp-info-cache
+*.lck
+*.kicad_prl
+
+# ===== Build outputs =====
+*.elf
+*.map
+*.merged.bin
+Firmware_v2/validation/*-build/
+Firmware_v2/validation/*-sketch/
+Firmware_v2/validation/downloads/
+Hardware_v2/power-switch-review/compiled/
+
+# ===== Kept locally, not published =====
+# (files stay on disk; excluded only to keep the repository readable)
+
+# Past versions, comparisons, and pre-change material
+archive/
+Firmware_v2/baseline-20261009/
+Firmware_v2/baseline-manifest.json
+Hardware_v2/central_base/revF/
+Hardware_v2/led_module/revF/
+Hardware_v2/manufacturing/ORDER_CURRENT/
+Hardware_v2/manufacturing/ORDER_CURRENT.zip
+Hardware_v2/CAD/eq-ring-20261021/backup/
+Hardware_v2/CAD/eq-ring-20261021/compare_A_B/
+
+# Dated review / verification logs
+Hardware_v2/validation/
+Hardware_v2/PASSIVES_AND_BAT_SERVICE_REVIEW.md
+Hardware_v2/manufacturing/current/*_2026*_JA.md
+Hardware_v2/manufacturing/current/ELECTRICAL_AUDIT_JA.md
+Hardware_v2/manufacturing/current/PREORDER_TESTS_JA.md
+Firmware_v2/REVIEW_JA.md
+Firmware_v2/REVIEW_*_JA.md
+docs/organization-validation.json
+
+# Third-party datasheets (redistribution not ours)
+Hardware_v2/references/
+
+# Large videos (GIFs are kept for the README)
+portfolio/cosense/videos/*.mp4
+
+# KiCad local history (nested git repos)
+.history/
+Hardware_v2/manufacturing/current/**/*_2026*_JA.md
+Hardware_v2/manufacturing/current/**/*_preview_2026*/

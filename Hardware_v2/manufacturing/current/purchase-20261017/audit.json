@@ -1,0 +1,197 @@
+{
+  "date": "2026-10-17",
+  "scope": "3 devices; Central RevG / IR RevE / LED RevG; Fusion v44",
+  "status": "purchase_lists_checked_with_open_items",
+  "hash_checks": [
+    {
+      "path": "Hardware_v2/central_base/revG/rgb-central-revg.kicad_pcb",
+      "matches_20261008": true,
+      "sha256": "4a3a231a1f86db2981a929dff0793e1955534d7036ebfa2e7f77437592ba71ee"
+    },
+    {
+      "path": "Hardware_v2/central_base/revG/rgb-central-revg.kicad_sch",
+      "matches_20261008": true,
+      "sha256": "57e5b86695fe1a884945289a657abc68006e0400eb1b6c65729690624e4a7d5f"
+    },
+    {
+      "path": "Hardware_v2/central_base/revG/rgb-central-revg.kicad_pro",
+      "matches_20261008": true,
+      "sha256": "40ac49a9ed3f01841d1500400d18fa69235638db269a805d3f342e66aad5ef01"
+    },
+    {
+      "path": "Hardware_v2/ir_module/revE/rgb-ir-head-reve.kicad_pcb",
+      "matches_20261008": true,
+      "sha256": "642572a532c722b6594bab617e7a4d62af266c10975f4105fbf1dbcbbacb1ea0"
+    },
+    {
+      "path": "Hardware_v2/ir_module/revE/rgb-ir-head-reve.kicad_sch",
+      "matches_20261008": true,
+      "sha256": "8a60c57dd9d37a4ad29cec9785ff824f54bdb4256d32eb0e0ef69679083961bb"
+    },
+    {
+      "path": "Hardware_v2/ir_module/revE/rgb-ir-head-reve.kicad_pro",
+      "matches_20261008": true,
+      "sha256": "1c30105644cd27455eeb3696d4615a8af91155143752ac529348784979861fdc"
+    },
+    {
+      "path": "Hardware_v2/led_module/revG/rgb-led-ph3-revg.kicad_pcb",
+      "matches_20261008": true,
+      "sha256": "2bdc27b47835705ddb42786f00b4b71a0f00561931d0191a49977c0ad3c0bc9b"
+    },
+    {
+      "path": "Hardware_v2/led_module/revG/rgb-led-ph3-revg.kicad_sch",
+      "matches_20261008": true,
+      "sha256": "c342e357653559e2b32e82adf03d0706c8974c375767a6f8f3782f0a247a25bf"
+    },
+    {
+      "path": "Hardware_v2/led_module/revG/rgb-led-ph3-revg.kicad_pro",
+      "matches_20261008": true,
+      "sha256": "d948fcfac40c8bbfc669fd2738ee4ea54f9b06ee6221833f14b59b314e1ed6aa"
+    },
+    {
+      "path": "Hardware_v2\\manufacturing\\current\\Central_RevG\\Gerber.zip",
+      "matches_20261008": true,
+      "sha256": "a8df8ffbe68f55ba854e174db669bb64132d682f54e6eaa80ceb3d63cba1c959"
+    },
+    {
+      "path": "Hardware_v2\\manufacturing\\current\\IR_RevE\\Gerber.zip",
+      "matches_20261008": true,
+      "sha256": "6d4c19e6d46744ca2758568b7e566187fd53a8a12ef0c7d7a4633022b80b66ea"
+    },
+    {
+      "path": "Hardware_v2\\manufacturing\\current\\LED_RevG\\Gerber.zip",
+      "matches_20261008": true,
+      "sha256": "892b9caf89a2bc0b3ff876f51a63ba3285ddf9102244b1acf68fc4af36743323"
+    },
+    {
+      "path": "Hardware_v2\\manufacturing\\current\\Central_RevG\\BOM_JLC_HAND_SWITCH.csv",
+      "matches_20261008": true,
+      "sha256": "d30f1fcc0835f6f06126440c4f3be551e9765a91e644e8e8390666c54adeb6bd"
+    },
+    {
+      "path": "Hardware_v2\\manufacturing\\current\\Central_RevG\\CPL_JLC_HAND_SWITCH.csv",
+      "matches_20261008": true,
+      "sha256": "9c6d6234cd92a681208556119902f672daf16b4ce79d292c96d6038681290daa"
+    }
+  ],
+  "BOM_counts_per_device": {
+    "central": {
+      "Hand": 4,
+      "Factory": 15,
+      "DNP": 0
+    },
+    "IR": {
+      "Hand": 5,
+      "Factory": 0,
+      "DNP": 0
+    },
+    "LED": {
+      "Hand": 32,
+      "Factory": 0,
+      "DNP": 0
+    }
+  },
+  "factory_parts_per_board": 15,
+  "required_for_3_devices": {
+    "RC0805FR-072KL": 3,
+    "RC0805FR-07100RL": 3,
+    "CC0805KRX7R9BB104_hand": 27,
+    "S3B-PH-K-S(LF)(SN)": 48,
+    "B2B-PH-K-S(LF)(SN)": 3,
+    "WS2812B-V6": 24,
+    "OSI5FU3A11C": 3,
+    "TSOP38238": 3,
+    "SS-12D00G3": 3,
+    "socket_contacts": 69,
+    "male_contacts": 69,
+    "PH3_cables": 24,
+    "PH4_pigtails": 3,
+    "M2x6": 54,
+    "M2x6_GY_conditional": 6,
+    "M2x10": 12,
+    "M3x10": 15,
+    "M2_nuts": 66,
+    "M3_nuts": 15,
+    "PCW-0205-03": 54,
+    "PCW-0205-03_GY_conditional": 6
+  },
+  "screw_purchase_bags": {
+    "Y823-0206_20pack": 3,
+    "Y823-0210_20pack": 1,
+    "Y805-0310_10pack": 2,
+    "10184672_14pack": 5,
+    "10184674_14pack": 2
+  },
+  "corrections": [
+    "2k resistor Marutsu code M1535-1564 was incorrect; verified correct CT code M1536-1564 / 15361564",
+    "100R resistor correct CT URL 15357492 now verified",
+    "current main PH3 listing title and specification both 3 pins; former mismatch is no longer present on this listing",
+    "obsolete one-device/LED10/100nF20 instructions superseded by three-device quantities"
+  ],
+  "open_items": [
+    "LED PH3 double-ended cable procurement quantity24 and routed length, especially upper/lower crossing",
+    "heat-shrink exact purchasable item and joint fit",
+    "actual owned quantities to deduct from shopping totals",
+    "received battery polarity, mat clearance, user-owned USB fit, cable continuity and assembled functional/mechanical checks",
+    "optional GY spacer height/external size/thread depth only if instability occurs"
+  ],
+  "PCB_ERC_DRC_rerun": false,
+  "basis_of_electrical_validation": "20261008 ERC/DRC record reused because nine source files and five manufacturing files have matching hashes",
+  "physical_test_performed": false,
+  "CAD_changed": false,
+  "slicer_run": false,
+  "order_submitted": false,
+  "native_fasteners_per_device": {
+    "M2x6": 18,
+    "M2x6_GY_conditional": 2,
+    "M2x10": 4,
+    "M3x10": 5,
+    "M2_nuts": 22,
+    "M3_nuts": 5,
+    "PCW-0205-03": 18,
+    "PCW-0205-03_GY_conditional": 2
+  },
+  "native_fastener_source": "v43 full-body baseline plus v44 cloud readback: fastener positions changed, quantities and thread lengths preserved",
+  "user_confirmed_sources_20261017": {
+    "IR_RX": "TSOP38238 / Sengoku",
+    "IMU": "REES52 GY-521 MPU6050 / Amazon",
+    "battery": "EEMB 103454 2000mAh wired / Amazon B08214DJLJ",
+    "USB": "user-owned straight USB-C data cable",
+    "battery_fixing": "user-owned rubber mat",
+    "washer": "Amazon uxcell B0FL996M3Q nylon ID2.5 OD5 t0.3, 120pack x1; confirmed by user",
+    "GY_spacer": "optional only if unstable after assembly; exclude initial purchase",
+    "IR_cable": "Akizuki115801 DG01032-0054-01 PH4 equivalent 150mm AWG24 single-ended; qty3, JPY180"
+  },
+  "additional_candidates": {
+    "BAT_plus_jumper": "stranded AWG26; initial 30-50mm estimate, not measured",
+    "LED_cable": "Adafruit 4336 PH3 100mm 22AWG; 24 needed; listing stock14 dated 2026-10-15",
+    "IR_cable": "selected Akizuki115801, replaces Amazon B089GKQ1KK and Adafruit3568",
+    "GY_spacer": "deferred optional; actual height measured if needed",
+    "washer": "confirmed Amazon B0FL996M3Q, replacing reference PCW; 54 basic +6 optional GY"
+  },
+  "rejected_user_proposals": {
+    "B091JQV332": "PH3 AWG24 single-ended 100mm; not double-ended. Splicing24 cables adds72 joints; reject for minimal-solder LED chain."
+  },
+  "precrimped_wire_allowed": true,
+  "LED_precrimped_option": {
+    "part": "01SPHSPH-26L150",
+    "supplier": "Marutsu2563380",
+    "housing": "JST PHR-3 Akizuki112796",
+    "per_cable": {
+      "wires": 3,
+      "housings": 2
+    },
+    "all_24": {
+      "wires_required": 72,
+      "wires_purchase_multiple10": 80,
+      "housings": 48
+    },
+    "crossing_only_3": {
+      "wires_required": 9,
+      "wires_purchase": 10,
+      "housings": 6,
+      "completed_100mm_cables": 21
+    },
+    "selection": "hybrid proposed, not yet selected; no duplicate purchases"
+  }
+}

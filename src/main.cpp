@@ -5,16 +5,22 @@
  * 機能: 赤外線で色情報を交換するインタラクティブオーブ
  * 
  * ピン配置:
- *   D10 (GPIO9)  - NeoPixel Data
+ *   D8  (GPIO7)  - NeoPixel Data
  *   D4  (GPIO5)  - MPU6050 SDA
  *   D5  (GPIO6)  - MPU6050 SCL
- *   D8  (GPIO7)  - IR LED (送信)
+ *   D0  (GPIO1)  - IR LED (送信)
  *   D9  (GPIO8)  - IR Receiver (受信)
  */
 
 #include <Arduino.h>
+#ifndef WS2812B_V6_DIRECT_BATTERY
 #include <Adafruit_NeoPixel.h>
+#endif
+#ifdef IMU_LSM6DS3TR_C
+#include <Adafruit_LSM6DS3TRC.h>
+#else
 #include <Adafruit_MPU6050.h>
+#endif
 #include <Adafruit_Sensor.h>
 #include <Wire.h>
 #include "driver/rmt.h"
@@ -29,10 +35,10 @@
 const uint8_t MY_ID = 0;
 
 // --- ピン定義 --------------------------------------------------------
-#define PIN_NEOPIXEL    9   // D10 (GPIO9)
+#define PIN_NEOPIXEL    7   // D8  (GPIO7)
 #define PIN_SDA         5   // D4  (GPIO5)
 #define PIN_SCL         6   // D5  (GPIO6)
-#define PIN_IR_TX       7   // D8  (GPIO7)
+#define PIN_IR_TX       1   // D0  (GPIO1)
 #define PIN_IR_RX       8   // D9  (GPIO8)
 
 // --- RMT チャンネル ---------------------------------------------------
@@ -40,8 +46,16 @@ const uint8_t MY_ID = 0;
 #define RMT_RX_CHANNEL  RMT_CHANNEL_4   // ESP32-S3: RX は CH4-7
 
 // --- LED設定 ---------------------------------------------------------
-#define NUM_LEDS        12      // LEDの数
+#ifndef NUM_LEDS
+#define NUM_LEDS        12      // 従来実機の既定値。v2はビルド設定で8灯を指定
+#endif
 #define BRIGHTNESS      100     // 明るさ (0-255)
+
+#ifdef WS2812B_V6_DIRECT_BATTERY
+#include "V6LedDriver.h"
+#include "V6SwitchPower.h"
+V6LedDriver v6Leds;
+#endif
 
 // --- 動作タイミング ---------------------------------------------------
 #define GIVING_DURATION     5000    // 色を放出しきる時間 (ms)
@@ -68,6 +82,7 @@ const uint8_t MY_ID = 0;
 #define TOLERANCE_US    250
 
 #define IR_TOTAL_SYMBOLS 36     // スタート(1) + データ(34) + ストップ(1)
+#define IR_MAX_FRAMES_PER_LOOP 3 // 1ループで処理する受信フレーム上限
 
 // =====================================================================
 //  デバッグ
@@ -96,6 +111,15 @@ struct Color {
     uint8_t b;
 };
 
+/** 1ループ分のセンサー読み取り結果 */
+struct SensorSnapshot {
+    float ax;
+    float ay;
+    float az;
+    float accelMag;
+    float accelDelta;
+};
+
 /** オーブの状態 */
 enum OrbState {
     STATE_NORMAL,       // 固有色で待機
@@ -120,8 +144,16 @@ static const Color BASE_COLORS[] = {
 // =====================================================================
 
 // --- ハードウェア -----------------------------------------------------
+#ifdef WS2812B_V6_DIRECT_BATTERY
+V6PixelBuffer strip;
+#else
 Adafruit_NeoPixel strip(NUM_LEDS, PIN_NEOPIXEL, NEO_GRB + NEO_KHZ800);
-Adafruit_MPU6050  mpu;
+#endif
+#ifdef IMU_LSM6DS3TR_C
+Adafruit_LSM6DS3TRC mpu; // Existing Rev C PCB candidate; not a sourcing decision.
+#else
+Adafruit_MPU6050 mpu;
+#endif
 
 // --- 状態管理 ---------------------------------------------------------
 OrbState currentState    = STATE_NORMAL;
@@ -142,9 +174,54 @@ unsigned long       lastIRSendTime = 0;
 
 // --- IR 受信 ----------------------------------------------------------
 static RingbufHandle_t ir_rx_ringbuf = NULL;
+static bool irTxReady = false;
+static bool irRxReady = false;
 
 // --- センサー ---------------------------------------------------------
 float lastAccelMag = 0.0f;
+
+#ifdef WS2812B_V6_DIRECT_BATTERY
+static_assert(PIN_IR_TX == v6::kIrTxPin && PIN_NEOPIXEL == v6::kDataPin &&
+              PIN_SDA == v6::kSdaPin && PIN_SCL == v6::kSclPin,
+              "Rev D pin assignments disagree");
+static void shutdown_for_off() {
+    v6Leds.end();
+    if (irTxReady) {
+        rmt_tx_stop(RMT_TX_CHANNEL);
+        rmt_driver_uninstall(RMT_TX_CHANNEL);
+        irTxReady = false;
+    }
+    if (irRxReady) {
+        rmt_rx_stop(RMT_RX_CHANNEL);
+        rmt_driver_uninstall(RMT_RX_CHANNEL);
+        irRxReady = false;
+        ir_rx_ringbuf = NULL;
+    }
+    const bool imuStopped = v6::powerDownImu(Wire);
+    DEBUG_PRINTF("OFF: IMU power-down readback=%s\n", imuStopped ? "OK" : "FAILED/ABSENT");
+    Wire.end();
+    pinMode(PIN_SDA, INPUT);
+    pinMode(PIN_SCL, INPUT);
+    DEBUG_PRINTLN("OFF: IR stopped, NeoPixel power off, entering deep sleep");
+    // TSOP38238 has no shutdown input: its 3.3V supply remains connected.
+}
+v6::SwitchPower switchPower(shutdown_for_off);
+static bool service_power_switch() {
+    const bool running = switchPower.poll();
+    if (!running) v6Leds.suspend();
+    return running;
+}
+#endif
+
+static void delay_with_power_check(uint32_t duration) {
+    const uint32_t start = millis();
+    while (uint32_t(millis() - start) < duration) {
+#ifdef WS2812B_V6_DIRECT_BATTERY
+        service_power_switch();
+#endif
+        delay(1);
+    }
+}
 
 // =====================================================================
 //  ユーティリティ
@@ -170,32 +247,45 @@ static void update_leds(const Color &c) {
     for (int i = 0; i < NUM_LEDS; i++) {
         strip.setPixelColor(i, packed);
     }
+#ifdef WS2812B_V6_DIRECT_BATTERY
+    v6Leds.show(strip);
+#else
     strip.show();
+#endif
 }
 
 // =====================================================================
 //  センサー
 // =====================================================================
 
-/** Z 軸加速度で逆さま判定 */
-static bool is_upside_down() {
-    sensors_event_t a, g, temp;
-    mpu.getEvent(&a, &g, &temp);
-    return a.acceleration.z < UPSIDE_DOWN_THRESHOLD;
-}
-
-/** 加速度の急変で「振り」を判定 */
-static bool is_shaken() {
+/** MPU6050を1回だけ読み、状態判定に使う値をまとめる */
+static SensorSnapshot read_sensor_snapshot() {
     sensors_event_t a, g, temp;
     mpu.getEvent(&a, &g, &temp);
 
     float mag = sqrtf(a.acceleration.x * a.acceleration.x +
                       a.acceleration.y * a.acceleration.y +
                       a.acceleration.z * a.acceleration.z);
-    float diff = fabsf(mag - lastAccelMag);
+    float delta = fabsf(mag - lastAccelMag);
     lastAccelMag = mag;
 
-    return diff > SHAKE_THRESHOLD;
+    return {
+        a.acceleration.x,
+        a.acceleration.y,
+        a.acceleration.z,
+        mag,
+        delta,
+    };
+}
+
+/** Z 軸加速度で逆さま判定 */
+static bool is_upside_down(const SensorSnapshot &sensor) {
+    return sensor.az < UPSIDE_DOWN_THRESHOLD;
+}
+
+/** 加速度の急変で「振り」を判定 */
+static bool is_shaken(const SensorSnapshot &sensor) {
+    return sensor.accelDelta > SHAKE_THRESHOLD;
 }
 
 // =====================================================================
@@ -331,9 +421,12 @@ static void setup_ir_tx() {
     tx_cfg.tx_config.carrier_duty_percent = 33;
     tx_cfg.tx_config.carrier_en       = true;
     tx_cfg.tx_config.carrier_level    = RMT_CARRIER_LEVEL_HIGH;
+    tx_cfg.tx_config.idle_output_en   = true;
+    tx_cfg.tx_config.idle_level       = RMT_IDLE_LEVEL_LOW;
 
     ESP_ERROR_CHECK(rmt_config(&tx_cfg));
     ESP_ERROR_CHECK(rmt_driver_install(RMT_TX_CHANNEL, 0, 0));
+    irTxReady = true;
 
     DEBUG_PRINTLN("IR TX initialized");
 }
@@ -348,6 +441,7 @@ static void setup_ir_rx() {
 
     ESP_ERROR_CHECK(rmt_config(&rx_cfg));
     ESP_ERROR_CHECK(rmt_driver_install(RMT_RX_CHANNEL, 2048, 0));
+    irRxReady = true;
 
     // リングバッファ取得
     rmt_get_ringbuf_handle(RMT_RX_CHANNEL, &ir_rx_ringbuf);
@@ -360,6 +454,9 @@ static void setup_ir_rx() {
 
 /** 赤外線で色情報を送信 (非ブロッキング) */
 static void ir_send(const Color &c) {
+#ifdef WS2812B_V6_DIRECT_BATTERY
+    if (!service_power_switch()) return;
+#endif
     encode_ir_data(MY_ID, c.r, c.g, c.b);
     rmt_write_items(RMT_TX_CHANNEL, ir_tx_items, IR_TOTAL_SYMBOLS, false);
     DEBUG_PRINTF("IR TX: ID=%d R=%d G=%d B=%d\n", MY_ID, c.r, c.g, c.b);
@@ -381,14 +478,14 @@ static void apply_received_color(uint8_t r, uint8_t g, uint8_t b) {
 //  IR 受信処理 (メインループから呼ぶ)
 // =====================================================================
 
-static void process_ir_receive() {
-    if (ir_rx_ringbuf == NULL) return;
+static bool process_one_ir_frame() {
+    if (ir_rx_ringbuf == NULL) return false;
 
     size_t rx_size = 0;
     rmt_item32_t *items = (rmt_item32_t *)xRingbufferReceive(
         ir_rx_ringbuf, &rx_size, pdMS_TO_TICKS(0));  // ノンブロッキング
 
-    if (items == NULL) return;
+    if (items == NULL) return false;
 
     size_t num_items = rx_size / sizeof(rmt_item32_t);
 
@@ -398,12 +495,12 @@ static void process_ir_receive() {
     // リングバッファを解放
     vRingbufferReturnItem(ir_rx_ringbuf, (void *)items);
 
-    if (!ok) return;
+    if (!ok) return true;
 
     // 自分のIDは無視 (反射波 / ループバック防止)
     if (id == MY_ID) {
         DEBUG_PRINTLN("IR RX: ignored own signal");
-        return;
+        return true;
     }
 
     DEBUG_PRINTF("IR RX: ID=%d R=%d G=%d B=%d\n", id, r, g, b);
@@ -416,6 +513,20 @@ static void process_ir_receive() {
         currentState = STATE_MIXED;
         DEBUG_PRINTLN("State → MIXED (IR received)");
     }
+
+    return true;
+}
+
+static void process_ir_receive() {
+    for (int i = 0; i < IR_MAX_FRAMES_PER_LOOP; i++) {
+        if (!process_one_ir_frame()) {
+            break;
+        }
+    }
+}
+
+static bool should_process_ir_receive() {
+    return currentState != STATE_GIVING;
 }
 
 // =====================================================================
@@ -440,8 +551,17 @@ static const char *state_name(OrbState s) {
 // =====================================================================
 
 void setup() {
+#ifdef WS2812B_V6_DIRECT_BATTERY
+    switchPower.begin();
+    Wire.begin(PIN_SDA, PIN_SCL);
+    Wire.setTimeOut(25);
+#endif
     Serial.begin(115200);
-    delay(1000);    // USB CDC安定待ち
+    delay_with_power_check(1000); // Also accepts OFF during USB CDC startup.
+#ifdef WS2812B_V6_DIRECT_BATTERY
+    while (!service_power_switch()) delay(1);
+    DEBUG_PRINTF("Power: wake cause=%d, RUN accepted\n", int(esp_sleep_get_wakeup_cause()));
+#endif
 
     DEBUG_PRINTLN("=== RGBな関係 ===");
     DEBUG_PRINTF("Orb ID : %d (%s)\n", MY_ID,
@@ -454,24 +574,43 @@ void setup() {
     // --- NeoPixel ---
     strip.begin();
     strip.setBrightness(BRIGHTNESS);
+#ifdef WS2812B_V6_DIRECT_BATTERY
+    if (!v6Leds.begin()) DEBUG_PRINTLN("ERROR: V6 LED driver disabled");
+#endif
     update_leds(myColor);
     DEBUG_PRINTLN("NeoPixel initialized");
 
     // --- MPU6050 ---
+#ifndef WS2812B_V6_DIRECT_BATTERY
     Wire.begin(PIN_SDA, PIN_SCL);
-    if (!mpu.begin(MPU6050_I2CADDR_DEFAULT, &Wire)) {
-        DEBUG_PRINTLN("ERROR: MPU6050 not found!");
+#endif
+#ifdef IMU_LSM6DS3TR_C
+    const bool imuFound = mpu.begin_I2C(0x6A, &Wire); // PCB SA0 = GND
+#else
+    const bool imuFound = mpu.begin(MPU6050_I2CADDR_DEFAULT, &Wire);
+#endif
+    if (!imuFound) {
+        DEBUG_PRINTLN("ERROR: configured IMU not found!");
         // エラー表示: 白色点滅
         while (true) {
+#ifdef WS2812B_V6_DIRECT_BATTERY
+            if (!service_power_switch()) { delay(1); continue; }
+#endif
             update_leds({255, 255, 255});
-            delay(300);
+            delay_with_power_check(300);
             update_leds({0, 0, 0});
-            delay(300);
+            delay_with_power_check(300);
         }
     }
+#ifdef IMU_LSM6DS3TR_C
+    mpu.setAccelRange(LSM6DS_ACCEL_RANGE_16_G);
+    mpu.setAccelDataRate(LSM6DS_RATE_52_HZ);
+    mpu.setGyroDataRate(LSM6DS_RATE_52_HZ);
+#else
     mpu.setAccelerometerRange(MPU6050_RANGE_16_G);
     mpu.setFilterBandwidth(MPU6050_BAND_21_HZ);
-    DEBUG_PRINTLN("MPU6050 initialized");
+#endif
+    DEBUG_PRINTLN("Configured IMU initialized");
 
     // --- IR ---
     setup_ir_tx();
@@ -485,10 +624,18 @@ void setup() {
 // =====================================================================
 
 void loop() {
+#ifdef WS2812B_V6_DIRECT_BATTERY
+    if (!service_power_switch()) { delay(1); return; }
+#endif
     unsigned long now = millis();
 
-    // --- 常時: IR 受信チェック ---
-    process_ir_receive();
+    // --- IR 受信チェック (GIVING中は自己送信の反射を避けるため処理しない) ---
+    if (should_process_ir_receive()) {
+        process_ir_receive();
+    }
+
+    // --- 常時: センサー読み取り (1ループ1回) ---
+    SensorSnapshot sensor = read_sensor_snapshot();
 
     // --- 状態ごとの処理 ---
     switch (currentState) {
@@ -499,7 +646,7 @@ void loop() {
         case STATE_NORMAL: {
             update_leds(myColor);
 
-            if (is_upside_down()) {
+            if (is_upside_down(sensor)) {
                 currentState     = STATE_GIVING;
                 givingStartTime  = now;
                 givingStartColor = myColor;
@@ -534,7 +681,7 @@ void loop() {
                 DEBUG_PRINTLN("State → EMPTY");
             }
             // 元に戻した (もう逆さまでない)
-            else if (!is_upside_down()) {
+            else if (!is_upside_down(sensor)) {
                 currentState = STATE_MIXED;
                 DEBUG_PRINTLN("State → MIXED (returned upright)");
             }
@@ -547,12 +694,12 @@ void loop() {
         case STATE_MIXED: {
             update_leds(myColor);
 
-            if (is_upside_down()) {
+            if (is_upside_down(sensor)) {
                 currentState     = STATE_GIVING;
                 givingStartTime  = now;
                 givingStartColor = myColor;
                 DEBUG_PRINTLN("State → GIVING");
-            } else if (is_shaken()) {
+            } else if (is_shaken(sensor)) {
                 currentState       = STATE_RESETTING;
                 resettingStartTime = now;
                 resettingStartColor = myColor;
@@ -568,7 +715,7 @@ void loop() {
             static const Color COLOR_OFF = {0, 0, 0};
             update_leds(COLOR_OFF);
 
-            if (is_shaken()) {
+            if (is_shaken(sensor)) {
                 currentState        = STATE_RESETTING;
                 resettingStartTime  = now;
                 resettingStartColor = myColor;
@@ -596,5 +743,5 @@ void loop() {
         }
     }
 
-    delay(20);  // ~50 Hz ループ
+    delay_with_power_check(20);  // ~50 Hz; OFF is checked during the wait.
 }

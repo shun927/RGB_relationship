@@ -1,0 +1,59 @@
+{
+  "date": "2026-10-07",
+  "status": "passed",
+  "manufacturing_release": false,
+  "board": "IR RevE",
+  "factory_SMT": "bottom only",
+  "factory_refs": 3,
+  "ERC": 0,
+  "DRC": 0,
+  "unconnected": 0,
+  "parity": 0,
+  "CAD_mesh_checks": [
+    {
+      "file": "Hardware_v2\\CAD\\current\\print\\IR_SPACER.stl",
+      "sha256": "1d5b4cd8bc089326783907c8d473e8d108b947bf531d3778affa96867917be10",
+      "triangle_box_hits": 0,
+      "box_center_inside": false
+    },
+    {
+      "file": "Hardware_v2\\CAD\\compact-led-20261006\\COMPACT_UPPER_FRAME_REVD.stl",
+      "sha256": "3f4286c5f8d400bf2d93fef6c67df7d0a43a701e47b9571f5c9467ee086e9735",
+      "triangle_box_hits": 0,
+      "box_center_inside": false
+    },
+    {
+      "file": "Hardware_v2\\CAD\\compact-led-20261006\\COMPACT_LOWER_FRAME_REVD.stl",
+      "sha256": "1ff3aebd75532b0ee48050898ab49b877dfb4631b55d1d2678ecab871575aae0",
+      "triangle_box_hits": 0,
+      "box_center_inside": false
+    }
+  ],
+  "R1_world_box_mm": [
+    [
+      2.725,
+      -0.3,
+      66.65
+    ],
+    [
+      4.075,
+      0.8,
+      68.75
+    ]
+  ],
+  "CAD_assumptions": "same PCB mapping as adopted_parts_build.py; 0805 body height 1.1mm; exact main-port/full assembly not checked",
+  "CAD_Fusion_display_updated": false,
+  "new_quote_price_confirmed": true,
+  "native_sha256": {
+    "rgb-ir-head-reve.kicad_pcb": "642572a532c722b6594bab617e7a4d62af266c10975f4105fbf1dbcbbacb1ea0",
+    "rgb-ir-head-reve.kicad_sch": "8a60c57dd9d37a4ad29cec9785ff824f54bdb4256d32eb0e0ef69679083961bb",
+    "rgb-ir-head-reve.kicad_pro": "1c30105644cd27455eeb3696d4615a8af91155143752ac529348784979861fdc",
+    "bom.csv": "86b05fe6f929ab4ad3f6b9174161bf5d674a9337c2175bf7b95ff50e8cab2344"
+  },
+  "BOM_refs_match_CPL": true,
+  "CPL_all_bottom": true,
+  "changed": "R1 placement and IR_A/IR_TX routing only; sourcing Basic parts",
+  "schematic_netlist_unchanged": true,
+  "user_quote_USD": 13.99,
+  "user_preview_review": "user-preview-review.json"
+}

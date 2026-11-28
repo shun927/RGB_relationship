@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-07",
+  "status": "14_part_quote_files_prepared",
+  "SW1_factory": false,
+  "alternative_part": "SS-12D00G3",
+  "physical_switch_fit_verified": false,
+  "native_CAD_changed": false,
+  "source_screenshot_SW1_total_JPY": 2262.51,
+  "source_screenshot_quantity": 5,
+  "alternative_unit_price_JPY": 20,
+  "component_only_saving_for5_JPY": 2162.51,
+  "PH_candidate2_housing_alignment": "withdrawn_not_basis_for_assembly",
+  "PH_factory_pin1_verified": false,
+  "records": [
+    {
+      "input": "BOM_JLC.csv",
+      "output": "BOM_JLC_HAND_SWITCH.csv",
+      "removed": [
+        "SW1"
+      ],
+      "unchanged_refs": 14,
+      "sha256": "bbfe8a3df849e1cc96e2ea55fc04676c6262980ba6a3d62f9c017dab3e509a47"
+    },
+    {
+      "input": "CPL_JLC_PH_CENTER_PREVIEW_CHECK.csv",
+      "output": "CPL_JLC_HAND_SWITCH.csv",
+      "removed": [
+        "SW1"
+      ],
+      "unchanged_refs": 12,
+      "sha256": "9ce182b83e232393ca158162a4d63e5655792c73962d961442165409695c1a76",
+      "changed_refs": [
+        "J2",
+        "J3"
+      ]
+    }
+  ],
+  "PH_pin_mapping": "public_library_matched_order_preview_pending",
+  "manufacturing_release": false,
+  "superseding_audit": "Central RevG adds C3; existing PH/SW pads unchanged. Original calculation provenance retained; no new physical approval."
+}

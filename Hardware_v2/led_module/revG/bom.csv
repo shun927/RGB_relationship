@@ -1,0 +1,5 @@
+﻿"Reference","Quantity_per_board","Boards_per_device","Quantity_per_device","Value","Manufacturer","MPN","Footprint","Side","Assembly_owner","Technology","Notes"
+"U1","1","8","8","Addressable RGB LED","Worldsemi","WS2812B-V6","RGBRelationship:WS2812B_V6_5050","Top","Hand","SMT","HAND SMT, TOP. WS2812B-V6; pin1 VDD, pin2 DOUT, pin3 GND, pin4 DIN; printed triangle marks pin3 side."
+"J1","1","8","8","PH 3 pin side-entry","JST","S3B-PH-K-S(LF)(SN)","RGBRelationship:JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal","Bottom","Hand","THT","Hand THT, install from BOTTOM; mating opening outward. 1=LED_VBAT 2=GND 3=DIN(J1)/DOUT(J2)."
+"J2","1","8","8","PH 3 pin side-entry","JST","S3B-PH-K-S(LF)(SN)","RGBRelationship:JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal","Bottom","Hand","THT","Hand THT, install from BOTTOM; mating opening outward. 1=LED_VBAT 2=GND 3=DIN(J1)/DOUT(J2)."
+"C1","1","8","8","100nF / 50V X7R","Yageo","CC0805KRX7R9BB104","RGBRelationship:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder","Top","Hand","SMT","Non-polarized local VDD-GND capacitor. Hand-solder pads; fit before U1. Marutsu M1535-8205 CT."

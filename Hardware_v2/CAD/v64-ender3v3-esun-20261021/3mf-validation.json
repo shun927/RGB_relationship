@@ -1,0 +1,294 @@
+{
+  "status": "passed",
+  "CAD_version": 64,
+  "case_source_version": 63,
+  "source_3mf": "v63-ender3v3-esun-20261021\\RGB_v63_ALL_7_Ender3V3_eSUN_PLA_Basic_ONE_PLATE.3mf",
+  "output": "v64-ender3v3-esun-20261021\\RGB_v64_ALL_7_Ender3V3_eSUN_PLA_Basic_ONE_PLATE.3mf",
+  "objects": [
+    {
+      "id": "2",
+      "name": "FRAME_UPPER_USB_ACCESS",
+      "bounds_mm": [
+        [
+          19.391537999999997,
+          13.889734700000005,
+          -4.169311296209344e-08
+        ],
+        [
+          110.291854,
+          110.6903667,
+          78.20000175830688
+        ]
+      ]
+    },
+    {
+      "id": "4",
+      "name": "ORDERED_LOWER_FRAME_SYMMETRIC_LED",
+      "bounds_mm": [
+        [
+          24.7080177,
+          119.889746,
+          2.3461915077405138e-08
+        ],
+        [
+          104.9753743,
+          216.690378,
+          38.51698682346191
+        ]
+      ]
+    },
+    {
+      "id": "6",
+      "name": "SELECTED_CENTRAL_CASE_M3_NUT_ACCESS",
+      "bounds_mm": [
+        [
+          145.7916998,
+          10.490051000000005,
+          4.3051146647599126e-08
+        ],
+        [
+          207.8916982,
+          74.0900494,
+          19.45000024305115
+        ]
+      ]
+    },
+    {
+      "id": "8",
+      "name": "SELECTED_KEYED_SEAT_DEEP_IR_MOUNT",
+      "bounds_mm": [
+        [
+          162.841699,
+          91.040054,
+          -2.875976612415343e-08
+        ],
+        [
+          190.841699,
+          133.540054,
+          21.106193571240233
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "name": "clamp_M22",
+      "bounds_mm": [
+        [
+          138.8418383,
+          155.2901933,
+          0.0
+        ],
+        [
+          166.8415597,
+          183.2899147,
+          8.0
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "name": "ORDERED_IR_PORT_MASK_TX4p4_RX6p2",
+      "bounds_mm": [
+        [
+          182.3449639,
+          155.79168669999999,
+          2.587890612915089e-08
+        ],
+        [
+          209.3384341,
+          182.7884213,
+          16.800003025878908
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "name": "IR_SPACER_RELIEVED_FOR_C1",
+      "bounds_mm": [
+        [
+          167.841699,
+          196.540054,
+          0.0
+        ],
+        [
+          185.841699,
+          202.040054,
+          4.00000048
+        ]
+      ]
+    }
+  ],
+  "pairwise_gaps": [
+    {
+      "ids": [
+        "2",
+        "4"
+      ],
+      "AABB_gap_mm": 9.199379300000004
+    },
+    {
+      "ids": [
+        "2",
+        "6"
+      ],
+      "AABB_gap_mm": 35.4998458
+    },
+    {
+      "ids": [
+        "2",
+        "8"
+      ],
+      "AABB_gap_mm": 52.549845000000005
+    },
+    {
+      "ids": [
+        "2",
+        "10"
+      ],
+      "AABB_gap_mm": 52.955133238245324
+    },
+    {
+      "ids": [
+        "2",
+        "12"
+      ],
+      "AABB_gap_mm": 85.00458641746266
+    },
+    {
+      "ids": [
+        "2",
+        "14"
+      ],
+      "AABB_gap_mm": 103.35450386428163
+    },
+    {
+      "ids": [
+        "4",
+        "6"
+      ],
+      "AABB_gap_mm": 61.3480613872517
+    },
+    {
+      "ids": [
+        "4",
+        "8"
+      ],
+      "AABB_gap_mm": 57.86632470000001
+    },
+    {
+      "ids": [
+        "4",
+        "10"
+      ],
+      "AABB_gap_mm": 33.86646400000001
+    },
+    {
+      "ids": [
+        "4",
+        "12"
+      ],
+      "AABB_gap_mm": 77.36958960000001
+    },
+    {
+      "ids": [
+        "4",
+        "14"
+      ],
+      "AABB_gap_mm": 62.86632470000001
+    },
+    {
+      "ids": [
+        "6",
+        "8"
+      ],
+      "AABB_gap_mm": 16.9500046
+    },
+    {
+      "ids": [
+        "6",
+        "10"
+      ],
+      "AABB_gap_mm": 81.2001439
+    },
+    {
+      "ids": [
+        "6",
+        "12"
+      ],
+      "AABB_gap_mm": 81.70163729999999
+    },
+    {
+      "ids": [
+        "6",
+        "14"
+      ],
+      "AABB_gap_mm": 122.4500046
+    },
+    {
+      "ids": [
+        "8",
+        "10"
+      ],
+      "AABB_gap_mm": 21.7501393
+    },
+    {
+      "ids": [
+        "8",
+        "12"
+      ],
+      "AABB_gap_mm": 22.251632699999988
+    },
+    {
+      "ids": [
+        "8",
+        "14"
+      ],
+      "AABB_gap_mm": 63.0
+    },
+    {
+      "ids": [
+        "10",
+        "12"
+      ],
+      "AABB_gap_mm": 15.503404200000006
+    },
+    {
+      "ids": [
+        "10",
+        "14"
+      ],
+      "AABB_gap_mm": 13.287831654894225
+    },
+    {
+      "ids": [
+        "12",
+        "14"
+      ],
+      "AABB_gap_mm": 13.751632699999988
+    }
+  ],
+  "mesh_replacements": [
+    {
+      "object_id": "2",
+      "source": "reinforced-joints-20261021\\FRAME_UPPER_USB_ACCESS.stl",
+      "sha256": "4d274bfbb68eda56c16ca7308b314a4cfc551fced66f4850fd1d2a4ac95dea80",
+      "triangles": 10040,
+      "oriented_size_mm": [
+        90.90031600395756,
+        96.8006320296353,
+        78.20000171661377
+      ]
+    }
+  ],
+  "effective_settings_unchanged": true,
+  "changed_settings_keys": [
+    "print_settings_id (label only)"
+  ],
+  "support_reduction_applied": false,
+  "old_gcode_previews_removed": [],
+  "slicer_run": false,
+  "support_footprints_not_yet_sliced": true,
+  "source_sha256": "7d203efad9d485ee26f15be3deb59b6fb401dff531ab87367d2339b6b5ed180a",
+  "output_sha256": "adf6c8b567f9561f97fcac7497ac3ffcd56f1ad046063bba62c4786d15e20b97",
+  "other_6_print_meshes_byte_identical_to_v63": true
+}

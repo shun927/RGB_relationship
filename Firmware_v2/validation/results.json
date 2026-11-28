@@ -1,0 +1,65 @@
+{
+  "date": "2026-10-09",
+  "originals_and_saved_baseline_unchanged": true,
+  "preserved_files": 19,
+  "baseline_arduino_build_passed": true,
+  "baseline_flash_bytes": 358779,
+  "host_suites_passed": [
+    "orb_logic",
+    "switch_power_with_battery_wakeup",
+    "v6_waveform_limits"
+  ],
+  "builds": {
+    "red": {
+      "id": 0,
+      "core": "3.3.2",
+      "compiled_sources_match_work": true,
+      "binary_bytes": 361344,
+      "binary_sha256": "6aee158bf4f7970c555a92f01c68dc9677715df61afabe3a14bbb9edcdca7053"
+    },
+    "green": {
+      "id": 1,
+      "core": "3.3.2",
+      "compiled_sources_match_work": true,
+      "binary_bytes": 361360,
+      "binary_sha256": "0b37b82bc79f3c217d359e260b02409dfd35a9709f3059562a77e4e58a01db91"
+    },
+    "blue": {
+      "id": 2,
+      "core": "3.3.2",
+      "compiled_sources_match_work": true,
+      "binary_bytes": 361360,
+      "binary_sha256": "c14fed8f8af392be50eea02ccc1c43baee8d123208dac48701dc73a8925fca23"
+    }
+  },
+  "compiled_source_sha256": {
+    "main.cpp": "7FAC26FBF15D78BE7B4690625488AC8327EA08C56B9C8D3AED3D580E5B52778B",
+    "BatteryPolicy.h": "F816A29683645637F0F9C8676F650F93336D0BB2467EED33EB24F68B30921180",
+    "OrbConfig.h": "64C7251CB2208E92845B7467FE808A92E1C29EEC453BE8FEFF8187D9EB0F2DEA",
+    "OrbController.h": "9367F8B806271A604D07A1A1422C5F6F540E824815DEF44F96C9E7D8DE7CF56B",
+    "OrbMotion.h": "0E795EF920BFB87A1D7ED0D1E5D781286828D118796037D6EC3C407563CF6FE8",
+    "OrbProtocol.h": "0D2113116BE98213C6D4DC4982A1B1E4A45448377FDECFB6F0E737F34849F6FE",
+    "V6LedDriver.h": "8FA12D170409C0A266DC324C4D00CD088B56199828D1AA5EED09E9100B00CBC4",
+    "V6Pins.h": "D4A54C93AE955BA40DEFB708B03479FFACF7A1C75784C6DE4C6DA180CF6EBE4E",
+    "V6PixelBuffer.h": "BFA334FD2B43A9B5ED4785E26CEF65DAA28629C15253BF5A6E081DFD4DF89EE7",
+    "V6PowerPolicy.h": "4EF0379E856872F91351F18F9D93FFB278A778AAC458C578C72B9A9338E81CCB",
+    "V6SwitchPower.h": "3538EFC9764C8F6D114B3B835A5AF10F9015A1D81664FE6AC3F5BE041F7AB793"
+  },
+  "working_flash_bytes": {
+    "red": 361095,
+    "green": 361099,
+    "blue": 361107
+  },
+  "working_static_ram_bytes": 24332,
+  "platformio_verified": false,
+  "upload_performed": false,
+  "physical_tests_performed": false,
+  "pending": [
+    "IR extended frame and range",
+    "motion axis and sensitivity",
+    "ADC calibration and loaded LED voltage",
+    "battery sleep and wake on hardware",
+    "fault behavior on hardware",
+    "complete-orb current and runtime"
+  ]
+}

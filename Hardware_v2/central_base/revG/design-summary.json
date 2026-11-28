@@ -1,0 +1,253 @@
+{
+  "started": "2026-10-07",
+  "updated": "2026-10-08",
+  "status": "electrical_design_checked_physical_conditions_pending",
+  "manufacturing_release": false,
+  "revisions": {
+    "Central": "G",
+    "IR": "E",
+    "LED": "G"
+  },
+  "checks": {
+    "CentralG": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0,
+      "erc": 0
+    },
+    "IR": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0,
+      "erc": 0
+    },
+    "LED": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0,
+      "erc": 0
+    }
+  },
+  "existing_central_interface_nets_unchanged": true,
+  "added": {
+    "Central.C3": "100nF / 50V X7R / 0805, USB_SENSE to GND"
+  },
+  "DNP": [
+    "Central.R7",
+    "Central.R8"
+  ],
+  "factory_parts_per_central": 15,
+  "hand_parts_per_device": 41,
+  "total_parts_per_device_excluding_socket_headers_wires": 56,
+  "physical_test_done": false,
+  "firmware_build_passed": true,
+  "waveform_host_test_passed": true,
+  "MPU_host_test_passed": true,
+  "firmware_build": {
+    "Arduino_core": "3.3.2",
+    "fqbn": "esp32:esp32:XIAO_ESP32S3:CDCOnBoot=default,USBMode=hwcdc,PSRAM=opi",
+    "extra_flags": [
+      "NUM_LEDS=8",
+      "WS2812B_V6_DIRECT_BATTERY=1",
+      "IMU_MPU6050_MODULE=1"
+    ],
+    "flash_bytes": 358795,
+    "static_RAM_bytes": 23948,
+    "upload_performed": false
+  },
+  "LED_timing_ns": {
+    "zero_high": 325,
+    "zero_low": 975,
+    "one_high": 650,
+    "one_low": 650,
+    "bit": 1300,
+    "tick": 25,
+    "latch_us": 300
+  },
+  "source_sha256": {
+    "src/main.cpp": "ac00fddae66a30e0ef8cea23130176a65ead6d44850ef37f1df73ad82b7700e2",
+    "src/power_switch_bench.cpp": "e7a3941cf656f6b8e17740778e5c0ab8f07c094d745730f745673002a8efdf3b",
+    "platformio.ini": "63a7227d15c937f2f7c73f5687f542e59bbc4312b21116a38f06d56a56feef3f",
+    "include/V6LedDriver.h": "4356d67d55bc9aa25ee1aa2a0cb6a06dfcc284aef00973acdcdd0714722d8caf",
+    "include/V6Pins.h": "6142557e98fd6d73d789bd36e2421f07c1d70897935e6d5c17b2c730b7f95055",
+    "include/V6PixelBuffer.h": "bfa334fd2b43a9b5ed4785e26cef65daa28629c15253bf5a6e081dfd4df89ee7",
+    "include/V6PowerPolicy.h": "4ef0379e856872f91351f18f9d93ffb278a778aac458c578c72b9a9338e81ccb",
+    "include/V6SwitchPower.h": "72be966c4f38baf1bb827ae8fb650be9183778ae67c97b29e7cd5bf21bb77b0e"
+  },
+  "PCB_source_sha256": {
+    "Hardware_v2/central_base/revG/rgb-central-revg.kicad_pcb": "4a3a231a1f86db2981a929dff0793e1955534d7036ebfa2e7f77437592ba71ee",
+    "Hardware_v2/central_base/revG/rgb-central-revg.kicad_pro": "81ae09ec7bcfe8a1dfce6c1501b5e4b94edae0860605f47f52f4fe2a79ed60cd",
+    "Hardware_v2/central_base/revG/rgb-central-revg.kicad_sch": "57e5b86695fe1a884945289a657abc68006e0400eb1b6c65729690624e4a7d5f",
+    "Hardware_v2/ir_module/revE/rgb-ir-head-reve.kicad_pcb": "642572a532c722b6594bab617e7a4d62af266c10975f4105fbf1dbcbbacb1ea0",
+    "Hardware_v2/ir_module/revE/rgb-ir-head-reve.kicad_pro": "1c30105644cd27455eeb3696d4615a8af91155143752ac529348784979861fdc",
+    "Hardware_v2/ir_module/revE/rgb-ir-head-reve.kicad_sch": "8a60c57dd9d37a4ad29cec9785ff824f54bdb4256d32eb0e0ef69679083961bb",
+    "Hardware_v2/led_module/revG/rgb-led-ph3-revg.kicad_pcb": "2bdc27b47835705ddb42786f00b4b71a0f00561931d0191a49977c0ad3c0bc9b",
+    "Hardware_v2/led_module/revG/rgb-led-ph3-revg.kicad_pro": "d948fcfac40c8bbfc669fd2738ee4ea54f9b06ee6221833f14b59b314e1ed6aa",
+    "Hardware_v2/led_module/revG/rgb-led-ph3-revg.kicad_sch": "c342e357653559e2b32e82adf03d0706c8974c375767a6f8f3782f0a247a25bf"
+  },
+  "pending": [
+    "GY521 actual regulator output, I2C pullup voltage and 0x68 communications",
+    "loaded last-LED supply, ADC calibration and cutoff voltage",
+    "Q4 gate/rail, boot and shutdown actual load/standby current",
+    "IR range in final optical enclosure",
+    "PH final factory pin/lead/key orientation",
+    "module support and socket/lever/cap mechanical fit"
+  ],
+  "order_submitted": false,
+  "compiled_full_sha256": {
+    "Hardware_v2/power-switch-review/compiled/FullMPU/RGBPowerCheckMPU.ino.bin": "7ac9bbda6649b7c2592393bd8f77e001f5deec2597599320e5d996cda9d166a2",
+    "Hardware_v2/power-switch-review/compiled/FullMPU/RGBPowerCheckMPU.ino.bootloader.bin": "643a37f935e12aefc7b265c2de821444b1b92310cb84d3e523b13871d3ed88d6",
+    "Hardware_v2/power-switch-review/compiled/FullMPU/RGBPowerCheckMPU.ino.merged.bin": "308459215be4cdd0092fde240106c9ff6d0f9749b781fb9f5b7d82b47d661399",
+    "Hardware_v2/power-switch-review/compiled/FullMPU/RGBPowerCheckMPU.ino.partitions.bin": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+  },
+  "support_update_20261008": {
+    "date": "2026-10-08",
+    "revision": "Central RevG support update",
+    "support_hole_mm": [
+      89.7,
+      108.2
+    ],
+    "hole_diameter_mm": 2.2,
+    "reserved_diameter_mm": 7,
+    "maximum_support_envelope_diameter_mm": 6,
+    "spacer_height_mm_provisional": 11,
+    "moved_footprints": {
+      "R6": [
+        88,
+        114
+      ],
+      "R9": [
+        92,
+        113.7
+      ],
+      "R11": [
+        97,
+        108
+      ]
+    },
+    "net_assignments_unchanged": true,
+    "all_other_pad_coordinates_unchanged": true,
+    "nearest_pad_edges_mm": [
+      {
+        "distance": 4.37785621052131,
+        "ref": "R9",
+        "pin": "2"
+      },
+      {
+        "distance": 5.107408834232868,
+        "ref": "R6",
+        "pin": "2"
+      },
+      {
+        "distance": 5.515432893255069,
+        "ref": "R6",
+        "pin": "1"
+      },
+      {
+        "distance": 5.875,
+        "ref": "R11",
+        "pin": "1"
+      },
+      {
+        "distance": 6.11310068623116,
+        "ref": "R9",
+        "pin": "1"
+      },
+      {
+        "distance": 6.538396210080874,
+        "ref": "R7",
+        "pin": "2"
+      },
+      {
+        "distance": 7.641989269817118,
+        "ref": "R7",
+        "pin": "1"
+      },
+      {
+        "distance": 7.700000000000003,
+        "ref": "R11",
+        "pin": "2"
+      }
+    ],
+    "copper_rule_areas_both_layers": true,
+    "CAD_Fusion_v35_not_updated": true,
+    "physical_support_fit_pending": true,
+    "deferred_to_after_PCB_arrival": [
+      "actual_switch_lever_direction",
+      "actual_battery_mating_polarity"
+    ],
+    "order_submitted": false,
+    "checks": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0,
+      "erc": 0
+    },
+    "factory_parts_per_central": 15,
+    "CPL_three_positions_match_PCB": true,
+    "PH_CPL_unchanged": true,
+    "PCB_sha256": "1b454756b653232f2597f4462af3e8b510d1a7230bf178583ee15f74d0c274ee",
+    "Gerber_sha256": "8ba2d13d571e1d691995a775ec34c18c06eb24ffa9f20a0d9b70d21a06f7285e",
+    "CPL_sha256": "44fa956ebbf5268e91fba1928619d2bc456e40653baa310b1f3e15292d3a8c21",
+    "manufacturing_release": false
+  },
+  "central_final_review_20261008": {
+    "date": "2026-10-08",
+    "status": "central_design_reviewed_physical_tests_pending",
+    "checks": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0,
+      "erc": 0
+    },
+    "expected_functional_nets_verified": 16,
+    "all_previous_pad_net_assignments_unchanged": true,
+    "all_other_pad_positions_and_drills_unchanged": true,
+    "C4": {
+      "value": "100nF 50V X7R",
+      "before_center_mm": [
+        80,
+        113
+      ],
+      "after_center_mm": [
+        91.6,
+        87.42
+      ],
+      "orientation_degrees": 180,
+      "ADC_pad_to_capacitor_signal_pad_before_mm": 30.418009468076637,
+      "ADC_pad_to_capacitor_signal_pad_after_mm": 2.3299999999999983,
+      "near_ADC_layout_improvement_not_measured_failure": true
+    },
+    "factory_parts": 15,
+    "hand_parts": 4,
+    "DNP": [
+      "R7",
+      "R8"
+    ],
+    "factory_BOM_native_MPNs_match": true,
+    "SMT_CPL_centers_match": true,
+    "PH_positions_and_CPL_unchanged": true,
+    "support_clearance_7mm_preserved": true,
+    "manufacturing_release": false,
+    "order_submitted": false,
+    "CAD_Fusion_v35_not_updated": true,
+    "deferred_by_user": [
+      "switch_actual_lever_direction",
+      "battery_actual_mating_polarity"
+    ],
+    "pending": [
+      "actual loaded rail/ADC calibration/boot-off current",
+      "GY521 exact internal VDD net identification",
+      "JLC final PH assembly placement",
+      "support spacer height and module-side fit",
+      "IR communication range"
+    ],
+    "sha256": {
+      "Hardware_v2/central_base/revG/rgb-central-revg.kicad_pcb": "4a3a231a1f86db2981a929dff0793e1955534d7036ebfa2e7f77437592ba71ee",
+      "Hardware_v2/central_base/revG/rgb-central-revg.kicad_sch": "57e5b86695fe1a884945289a657abc68006e0400eb1b6c65729690624e4a7d5f",
+      "Hardware_v2/manufacturing/current/Central_RevG/Gerber.zip": "a8df8ffbe68f55ba854e174db669bb64132d682f54e6eaa80ceb3d63cba1c959",
+      "Hardware_v2/manufacturing/current/Central_RevG/BOM_JLC_HAND_SWITCH.csv": "d30f1fcc0835f6f06126440c4f3be551e9765a91e644e8e8390666c54adeb6bd",
+      "Hardware_v2/manufacturing/current/Central_RevG/CPL_JLC_HAND_SWITCH.csv": "9c6d6234cd92a681208556119902f672daf16b4ce79d292c96d6038681290daa"
+    }
+  }
+}

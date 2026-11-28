@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RGBな関係</title>
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<!--
+  RGBな関係：3 つの球を見る・設定するページ（2026-10-27、4 版目）。
+  Web Bluetooth。iPhone は Bluefy、PC は Chrome / Edge。球の BLE（include/OrbBle.h）をそのまま使う。
+-->
+<style>
+/* One dark look, like a device app: the selected orb large in the middle, quiet cards below.
+   Japanese text uses the system gothic (Hiragino on iPhone); Inter only for Latin and numbers. */
+:root{
+  --bg:#0b0b0c; --card:#161618; --card2:#1d1d20; --line:#2a2a2e; --ink:#f4f4f6; --dim:#8e8e95; --faint:#55555c;
+  --red:#ff453a; --green:#30d158; --blue:#0a84ff; --warn:#ffd60a; --alert:#ff453a; --good:#30d158;
+  --sans:"Inter","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI","Meiryo",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;
+  font-feature-settings:"tnum";padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.page{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;padding-top:16px}
+.brand{font-weight:600;font-size:17px;letter-spacing:-.01em;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.brand i{display:flex;gap:3px}
+.brand i b{width:7px;height:7px;border-radius:50%}
+.actions{display:flex;gap:8px;align-items:center}
+button{font:500 14px/1 var(--sans);color:var(--ink);background:var(--card2);border:0;border-radius:999px;padding:10px 16px;cursor:pointer;white-space:nowrap}
+button:hover{background:var(--line)}
+button.ghost{background:transparent;color:var(--dim);padding-inline:10px}
+button.ghost:hover{color:var(--ink)}
+button.lead{background:var(--ink);color:var(--bg)}
+button.danger{color:var(--alert)}
+button.armed{background:var(--alert);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+/* orb switcher */
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--card);border-radius:16px;padding:4px}
+.seg button{border-radius:12px;background:transparent;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--dim)}
+.seg button[aria-pressed=true]{background:var(--card2);color:var(--ink)}
+.seg .top{display:flex;align-items:center;gap:7px;font-size:14px}
+.seg .dot{width:10px;height:10px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--faint)}
+.seg .pc{font-size:12px;color:var(--dim)}
+.seg .pc.low{color:var(--alert)}
+
+/* the selected orb */
+.hero{display:flex;flex-direction:column;align-items:center;gap:18px;padding:22px 0 6px;text-align:center}
+.sphere{--c:#1d1d20;width:min(52vw,210px);aspect-ratio:1;max-width:100%;border-radius:50%;position:relative;transition:background .7s,box-shadow .7s}
+.sphere.lit{background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--c) 28%,#fff) 0%,var(--c) 46%,color-mix(in srgb,var(--c) 52%,#000) 100%);
+  box-shadow:0 0 90px 6px color-mix(in srgb,var(--c) 42%,transparent),0 30px 60px -20px color-mix(in srgb,var(--c) 60%,transparent)}
+.sphere.dark{background:radial-gradient(circle at 50% 38%,#2b2b30,#141416 72%);box-shadow:inset 0 0 0 1px var(--line)}
+.sphere.none{background:transparent;box-shadow:inset 0 0 0 1.5px var(--line)}
+.state{font-size:26px;font-weight:600;letter-spacing:.01em;margin:0}
+.desc{color:var(--dim);font-size:14px;margin:-12px 0 0}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--dim);background:var(--card);border-radius:999px;padding:6px 11px}
+.pill i{width:6px;height:6px;border-radius:50%;background:var(--faint)}
+.pill.on i{background:var(--good)} .pill.lost i{background:var(--alert)}
+.fault{background:color-mix(in srgb,var(--alert) 16%,var(--card));color:#ffb4ae;border-radius:16px;padding:12px 16px;font-size:14px}
+
+/* cards */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:var(--card);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.card.wide{grid-column:1/-1}
+.card .l{font-size:12px;color:var(--dim)}
+.card .big{font-size:26px;font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.card .big small{font-size:14px;font-weight:500;color:var(--dim);margin-left:2px}
+.card .sub{font-size:12px;color:var(--dim)}
+.bar{height:4px;border-radius:4px;background:var(--line);overflow:hidden;margin:8px 0 2px}
+.bar b{display:block;height:100%;border-radius:4px;transition:width .5s,background .5s}
+.colrow{display:flex;align-items:center;gap:10px}
+.chip{width:22px;height:22px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px #ffffff1a}
+.chan{display:flex;gap:12px;font-size:12px;color:var(--dim)}
+.chan b{color:var(--ink);font-weight:500;margin-left:3px}
+.lvrow{display:flex;align-items:center;gap:14px;margin-top:6px}
+.lvrow input{flex:1;min-width:0}
+.lvrow .big{min-width:3.2em;text-align:right}
+.counts{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;margin-top:6px}
+.counts b{display:block;font-size:22px;font-weight:600;letter-spacing:-.02em}
+.counts span{font-size:11px;color:var(--dim)}
+
+/* settings */
+details{background:var(--card);border-radius:20px}
+summary{cursor:pointer;list-style:none;padding:16px;font-weight:500;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:8px;height:8px;border-right:1.5px solid var(--dim);border-bottom:1.5px solid var(--dim);transform:rotate(45deg) translateY(-3px);transition:transform .2s}
+details[open] summary::after{transform:rotate(225deg) translate(-2px,-1px)}
+.set{display:flex;flex-direction:column}
+.row{display:flex;flex-direction:column;gap:10px;padding:14px 16px;border-top:1px solid var(--line)}
+.row>.l{font-size:13px;color:var(--dim);display:flex;justify-content:space-between;gap:8px}
+.row>.l b{color:var(--ink);font-weight:500}
+.ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ctl>input[type=text],.ctl>input[type=number]{flex:1 1 120px;min-width:0}
+input[type=range]{width:100%;accent-color:var(--ink)}
+input[type=number],input[type=text],select{font:15px/1.2 var(--sans);color:var(--ink);background:var(--card2);border:0;border-radius:12px;padding:10px 12px}
+.reply{font:12px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--dim);word-break:break-all;padding:0 16px 14px}
+.reply:empty{display:none}
+.empty{background:var(--card);border-radius:20px;padding:18px;color:var(--dim);font-size:14px;line-height:1.8}
+.empty b{color:var(--ink);font-weight:500}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);transform:translate(-50%,8px);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:14px;font-size:13px;font-weight:500;width:max-content;max-width:calc(100vw - 32px);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none;z-index:20}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@keyframes breathe{50%{filter:brightness(.88)}}
+@media (prefers-reduced-motion: no-preference){ .sphere.lit.live{animation:breathe 5s ease-in-out infinite} }
+@media (prefers-reduced-motion: reduce){ *{transition:none!important} }
+@media (max-width:380px){ .card .big{font-size:22px} .counts b{font-size:19px} }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="brand"><i aria-hidden="true"><b style="background:var(--red)"></b><b style="background:var(--green)"></b><b style="background:var(--blue)"></b></i>RGBな関係</div>
+    <div class="actions"><button id="demo" class="ghost" type="button">デモ</button><button id="add" class="lead" type="button">＋ つなぐ</button></div>
+  </header>
+  <nav class="seg" id="seg" aria-label="球をえらぶ"></nav>
+  <main id="main" aria-live="polite"></main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+"use strict";
+const SVC="7d3c0001-6b2a-4f3e-9a1d-52b0c0ffee01", STATUS_CH="7d3c0002-6b2a-4f3e-9a1d-52b0c0ffee01", CMD_CH="7d3c0003-6b2a-4f3e-9a1d-52b0c0ffee01";
+const SLOTS=["red","green","blue"], JP={red:"赤",green:"緑",blue:"青"};
+const MOOD={NORMAL:["いつもの色","生まれた色のまま光っている"],GIVING:["色をあげている","逆さにして、相手へ色を送っている"],
+  MIXED:["混ざった色","受け取った色が溶けこんでいる"],EMPTY:["空っぽ","振ると、生まれた色に戻る"],RESETTING:["もとの色へ","3 秒かけて戻っていく"]};
+const RE=/^(?:FAULT\(([^)]*)\) )?(red|green|blue) ([A-Z]+) BAT=(\d+)mV (\d+)% USB=(\d+)mV light=(\d+)% z=(-?[\d.]+) IR=(\d+)%\/(\d+)Hz TX=(\d+) RX=(\d+) MIX=(\d+) SELF=(\d+) BAD=(\d+)(?: rgb=([0-9A-Fa-f]{6}))?(?: up=(\d+)s)?(?: lv=(\d+)%)?/;
+const $=(s,el=document)=>el.querySelector(s), enc=new TextEncoder(), dec=new TextDecoder();
+const orbs={red:null,green:null,blue:null};
+let selected="red";
+
+function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove("show"),2600);}
+function parse(text){const m=RE.exec(text.trim());if(!m)return null;const n=i=>Number(m[i]);
+  return{fault:m[1]||null,name:m[2],state:m[3],bat:n(4),pct:n(5),usb:n(6),dim:n(7),z:Number(m[8]),duty:n(9),hz:n(10),tx:n(11),rx:n(12),mix:n(13),self:n(14),bad:n(15),
+    rgb:m[16]?m[16].toUpperCase():null,up:m[17]!=null?n(17):null,lv:m[18]!=null?n(18):null};}
+function dur(s){if(s==null)return["–",""];const h=Math.floor(s/3600),m=Math.floor(s%3600/60);return h?[h,`時間 ${m}分`]:m?[m,"分"]:[s,"秒"];}
+function ago(t){if(!t)return"–";const s=Math.round((Date.now()-t)/1000);return s<2?"いま更新":`${s}秒前に更新`;}
+function pctOf(o){return o&&(o.batPct!=null?o.batPct:(o.s?o.s.pct:null));}
+function lit(rgb){return rgb&&rgb!=="000000";}
+function batColor(p){return p<=10?"var(--alert)":p<=25?"var(--warn)":"var(--good)";}
+function live(o){return o&&(o.connected||o.demo);}
+
+/* ---------- switcher */
+function renderSeg(){
+  $("#seg").innerHTML=SLOTS.map(k=>{const o=orbs[k],s=o&&o.s,p=pctOf(o),c=s&&lit(s.rgb)?"#"+s.rgb:null,usb=s&&s.usb>3000;
+    const pc=!o?"未接続":!live(o)?(o.lost?"切れた":"接続中…"):p==null?"…":p+"%"+(usb?"・USB":"");
+    return`<button type="button" data-k="${k}" aria-pressed="${selected===k}"><span class="top"><span class="dot" style="${c?`background:${c};box-shadow:0 0 8px ${c}`:""}"></span>${JP[k]}</span>
+      <span class="pc ${p!=null&&p<=20&&!usb?"low":""}">${pc}</span></button>`;}).join("");
+  for(const b of $("#seg").children)b.onclick=()=>{selected=b.dataset.k;$("#main").dataset.slot="";renderAll();};
+}
+
+/* ---------- selected orb */
+function renderMain(){
+  const mn=$("#main"),k=selected,o=orbs[k];
+  if(!o){mn.dataset.slot="";
+    mn.innerHTML=`<div class="hero"><div class="sphere none"></div><p class="state">${JP[k]}の球</p><p class="desc">つながっていない</p></div>
+      <div class="empty">球の SW1 を <b>RUN</b> にして「<b>＋ つなぐ</b>」を押し、<b>RGB-Orb-${k}</b> を選ぶ。休止中の球と、ほかのアプリがつないでいる球は一覧に出ない。
+      ${navigator.bluetooth?"":"<br><br><b>このブラウザは Bluetooth が使えない。</b>iPhone は App Store の「Bluefy」で開く。PC は Chrome か Edge。「デモ」で見た目だけ試せる。"}</div>`;return;}
+  if(mn.dataset.slot!==k)build(mn,o,k);
+  const s=o.s,pl=$(".pill",mn);pl.className="pill "+(live(o)?"on":o.lost?"lost":"");
+  $(".pt",mn).textContent=o.demo?"デモ":o.connected?"接続中":o.lost?"切れた・つなぎ直し中":"つないでいる…";
+  if(!s)return;
+  const f=$(".fault",mn);f.hidden=!s.fault;if(s.fault)f.textContent=`異常（${s.fault}）：LED と IR を止めている。SW1 を OFF → RUN で直る。`;
+  const m=MOOD[s.state]||[s.state,""],rgb=s.rgb||"000000",col="#"+rgb;
+  const sp=$(".sphere",mn);sp.className="sphere "+(lit(rgb)?"lit":"dark")+(live(o)?" live":"");sp.style.setProperty("--c",lit(rgb)?col:"#1d1d20");
+  $(".state",mn).textContent=m[0];$(".desc",mn).textContent=m[1];
+  $(".chip",mn).style.background=col;$(".hex",mn).textContent="#"+rgb;
+  $(".chan",mn).innerHTML=["R","G","B"].map((n,i)=>`<span>${n}<b>${parseInt(rgb.slice(i*2,i*2+2),16)}</b></span>`).join("");
+  const p=pctOf(o),usb=s.usb>3000;
+  $(".b-pct",mn).innerHTML=`${p}<small>%</small>`;$(".bar b",mn).style.cssText=`width:${Math.max(2,p)}%;background:${batColor(p)}`;
+  $(".b-sub",mn).textContent=(s.bat/1000).toFixed(2)+" V"+(usb?"・USB 給電中":p<=20?"・充電して":"");
+  $(".i-big",mn).innerHTML=`${s.duty}<small>%</small>`;$(".i-sub",mn).textContent=`${(s.hz/1000).toFixed(0)} kHz・${hint(s.duty)}`;
+  $(".o-big",mn).textContent=s.z>3?"正立":s.z<-3?"逆さ":"横向き";$(".o-sub",mn).textContent=`z = ${s.z.toFixed(1)} m/s²`;
+  const d=dur(s.up);$(".u-big",mn).innerHTML=`${d[0]}<small>${d[1]}</small>`;
+  for(const x of["tx","rx","mix","self","bad"])$(".c-"+x,mn).textContent=s[x];
+  const lvs=$("#lvs");lvs.disabled=s.lv==null;
+  if(!o.lvTouched&&s.lv!=null){lvs.value=s.lv;$(".l-big",mn).innerHTML=`${s.lv}<small>%</small>`;}
+  $(".l-sub",mn).textContent=s.lv==null?"ファームの更新が必要":s.dim<100?`電池が少ないので、いまは ${Math.round(s.lv*s.dim/100)}% に落としている`:"指をはなすと球に送る・電源を切っても覚えている";
+  if(!o.irTouched){$("#irs").value=s.duty;$(".irv").textContent=s.duty+"%";$("#irhz").value=String(s.hz);}
+}
+function build(mn,o,k){
+  mn.dataset.slot=k;
+  mn.innerHTML=`
+  <div class="hero"><div class="sphere"></div><span class="pill"><i></i><span class="pt"></span></span><p class="state">–</p><p class="desc"></p></div>
+  <div class="fault" hidden></div>
+  <div class="grid" style="margin-top:20px">
+    <div class="card wide"><span class="l">いまの色</span>
+      <div class="colrow"><span class="chip"></span><span class="big hex">–</span></div><div class="chan"></div></div>
+    <div class="card wide"><label class="l" for="lvs">明るさ</label>
+      <div class="lvrow"><input id="lvs" type="range" min="5" max="100" step="1"><span class="big l-big">–</span></div><span class="sub l-sub"></span></div>
+    <div class="card"><span class="l">電池</span><span class="big b-pct">–</span><div class="bar"><b></b></div><span class="sub b-sub"></span></div>
+    <div class="card"><span class="l">IR の強さ</span><span class="big i-big">–</span><span class="sub i-sub"></span></div>
+    <div class="card"><span class="l">向き</span><span class="big o-big">–</span><span class="sub o-sub"></span></div>
+    <div class="card"><span class="l">起動から</span><span class="big u-big">–</span><span class="sub ago">–</span></div>
+    <div class="card wide"><span class="l">受け渡し</span>
+      <div class="counts"><div><b class="c-tx">–</b><span>送った</span></div><div><b class="c-rx">–</b><span>受けた</span></div><div><b class="c-mix">–</b><span>混ぜた</span></div>
+      <div><b class="c-self">–</b><span>反射</span></div><div><b class="c-bad">–</b><span>読めない</span></div></div></div>
+  </div>
+  <details style="margin-top:10px"><summary>設定</summary><div class="set">
+    <div class="row"><label class="l" for="irs">IR の強さ <b class="irv">–</b></label>
+      <input id="irs" type="range" min="1" max="50" step="1">
+      <div class="ctl"><select id="irhz" aria-label="IR の周波数"><option>38000</option><option>37000</option><option>36000</option><option>34000</option><option>40000</option></select>
+        <button id="irset" class="lead" type="button">この強さにする</button></div></div>
+    <div class="row"><label class="l" for="calv">電池電圧の補正<span>J1 をテスターで測った値（mV）</span></label>
+      <div class="ctl"><input id="calv" type="number" inputmode="numeric" placeholder="4218"><button id="cal" type="button">補正する</button><button id="calr" class="ghost" type="button">補正を消す</button></div></div>
+    <div class="row"><span class="l">覚えている色</span><div class="ctl"><button id="forget" type="button">消して生まれた色に戻す</button></div></div>
+    <div class="row"><label class="l" for="cmdv">コマンド<span>ir / light / cal / status / forget</span></label>
+      <div class="ctl"><input id="cmdv" type="text" placeholder="status" autocapitalize="off" autocomplete="off" spellcheck="false"><button id="cmd" type="button">送る</button></div></div>
+    <div class="row"><div class="ctl"><button id="disc" class="danger" type="button">この球を切断する</button></div></div>
+    <div class="reply"></div>
+  </div></details>`;
+  $("#lvs").addEventListener("input",e=>{o.lvTouched=true;$(".l-big").innerHTML=e.target.value+"<small>%</small>";});
+  $("#lvs").addEventListener("change",e=>{if(o.s&&o.s.lv==null)return toast("この球のファームは明るさを変えられません。更新が必要です");send(o,`light ${e.target.value}`,"lv");});
+  $("#irs").addEventListener("input",e=>{o.irTouched=true;$(".irv").textContent=e.target.value+"%";});
+  $("#irset").onclick=()=>send(o,`ir ${$("#irs").value} ${$("#irhz").value}`);
+  $("#cal").onclick=()=>{const v=Number($("#calv").value);if(!(v>=3000&&v<=4400))return toast("3000〜4400 mV の値を入れてください");send(o,`cal ${Math.round(v)}`);};
+  arm($("#calr"),"もう一度押すと消す",()=>send(o,"cal reset"));
+  arm($("#forget"),"もう一度押すと戻す",()=>send(o,"forget"));
+  $("#cmd").onclick=()=>{const v=$("#cmdv").value.trim();if(v)send(o,v);};
+  arm($("#disc"),"もう一度押すと切断",()=>disconnect(o));
+}
+function arm(btn,label,fn){const orig=btn.textContent;btn.onclick=()=>{if(btn.classList.contains("armed")){btn.classList.remove("armed");btn.textContent=orig;fn();return;}
+  btn.classList.add("armed");btn.textContent=label;setTimeout(()=>{btn.classList.remove("armed");btn.textContent=orig;},3000);};}
+function hint(d){return d<=7?"近くだけ":d<=12?"約 10 cm":d<=25?"やや遠く":"遠くまで";}
+function renderAll(){renderSeg();renderMain();}
+setInterval(()=>{const o=orbs[selected],el=$(".ago");if(o&&el)el.textContent=ago(o.t);},1000);
+
+/* ---------- Bluetooth */
+function place(o,name){if(o.slot===name)return;if(o.slot&&orbs[o.slot]===o)orbs[o.slot]=null;o.slot=name;orbs[name]=o;}
+function onText(o,text){
+  const s=parse(text);
+  if(s){o.s=s;o.t=Date.now();place(o,s.name);renderAll();return;}
+  if(text.trim()&&text!=="starting"){const r=$(".reply");if(r&&selected===o.slot)r.textContent="返事："+text;toast(`${JP[o.slot]||""}：${text}`);}
+}
+async function readStatus(o){try{onText(o,dec.decode(await o.status.readValue()));}catch(e){}}
+async function connect(o){
+  const server=await o.device.gatt.connect();
+  const svc=await server.getPrimaryService(SVC);
+  o.status=await svc.getCharacteristic(STATUS_CH);o.cmd=await svc.getCharacteristic(CMD_CH);
+  o.status.addEventListener("characteristicvaluechanged",e=>{const t=dec.decode(e.target.value);
+    if(!parse(t)&&/^(FAULT|red|green|blue)/.test(t))readStatus(o);else onText(o,t);});
+  await o.status.startNotifications();
+  try{const bs=await server.getPrimaryService("battery_service");o.batt=await bs.getCharacteristic("battery_level");
+    o.batt.addEventListener("characteristicvaluechanged",e=>{o.batPct=e.target.value.getUint8(0);renderAll();});
+    await o.batt.startNotifications();o.batPct=(await o.batt.readValue()).getUint8(0);}catch(e){}
+  o.connected=true;o.lost=false;renderAll();readStatus(o);
+}
+async function add(){
+  if(!navigator.bluetooth)return toast("このブラウザは Bluetooth が使えません。iPhone は Bluefy で開いてください");
+  let device;
+  try{device=await navigator.bluetooth.requestDevice({filters:[{namePrefix:"RGB-Orb-"}],optionalServices:[SVC,"battery_service"]});}catch(e){return;}
+  const name=(device.name||"").replace("RGB-Orb-","");
+  const known=SLOTS.map(k=>orbs[k]).find(o=>o&&o.device&&o.device.id===device.id);
+  if(known){if(!known.connected)reconnect(known);return toast("その球はもうつないでいます");}
+  const o={device,connected:false,lost:false,s:null,t:0};
+  if(SLOTS.includes(name)){place(o,name);selected=name;$("#main").dataset.slot="";}
+  renderAll();
+  device.addEventListener("gattserverdisconnected",()=>{o.connected=false;if(!o.closing){o.lost=true;renderAll();reconnect(o);}});
+  try{await connect(o);toast(`${JP[o.slot]||device.name}の球をつなぎました`);}
+  catch(e){o.lost=true;renderAll();toast("つなげませんでした。球が RUN か、ほかのアプリでつないでいないか確かめてください");reconnect(o);}
+}
+async function reconnect(o){
+  for(let i=0;i<30&&!o.connected&&!o.closing;i++){
+    await new Promise(r=>setTimeout(r,Math.min(2000*(i+1),15000)));
+    try{await connect(o);toast(`${JP[o.slot]||""}の球につなぎ直しました`);return;}catch(e){}
+  }
+}
+function disconnect(o){o.closing=true;try{o.device&&o.device.gatt.disconnect();}catch(e){}
+  if(o.slot)orbs[o.slot]=null;$("#main").dataset.slot="";renderAll();toast("切断しました");}
+async function send(o,text,what){
+  if(o.demo){$(".reply").textContent="返事："+demoReply(o,text);toast("デモ："+text);return;}
+  if(!o.connected||!o.cmd)return toast("つながっていません");
+  try{const d=enc.encode(text);if(o.cmd.writeValueWithoutResponse)await o.cmd.writeValueWithoutResponse(d);else await o.cmd.writeValue(d);
+    if(what=="lv")o.lvTouched=false;else o.irTouched=false;toast("送りました："+text);setTimeout(()=>readStatus(o),300);}
+  catch(e){toast("送れませんでした："+e.message);}
+}
+
+/* ---------- demo: sample readings, no orb connected */
+function demoReply(o,t){
+  if(t.startsWith("ir ")){o.s.duty=Number(t.split(" ")[1])||o.s.duty;o.irTouched=false;renderAll();return`IR set: duty=${o.s.duty}% carrier=38000Hz (saved)`;}
+  if(t.startsWith("light ")){o.s.lv=Number(t.split(" ")[1]);o.lvTouched=false;renderAll();return`Light set: ${o.s.lv}% (saved)`;}
+  if(t==="forget"){o.s.state="NORMAL";o.s.rgb={red:"FF0000",green:"00FF00",blue:"0000FF"}[o.slot];renderAll();return"Saved colour cleared; back to the base colour";}
+  return"（デモ）";}
+function demo(){
+  const rows=[["red","MIXED",4105,72,"FF7A00",12,9,7,0,3,-9.6,410],["green","NORMAL",3712,18,"00FF00",0,0,0,0,0,9.8,410],["blue","MIXED",4198,100,"20A8FF",11,10,9,11,2,9.7,5060]];
+  for(const[name,state,bat,pct,rgb,tx,rx,mix,self,bad,z,usb]of rows){
+    if(orbs[name]&&!orbs[name].demo)continue;
+    orbs[name]={demo:true,slot:name,connected:true,t:Date.now(),s:{fault:null,name,state,bat,pct,usb,z,duty:10,hz:38000,tx,rx,mix,self,bad,rgb,up:3725,lv:39,dim:pct<=20?70:100}};
+  }
+  $("#main").dataset.slot="";renderAll();toast("デモ表示です（球にはつないでいません）");
+}
+$("#add").onclick=add;$("#demo").onclick=demo;
+renderAll();
+</script>
+</body>
+</html>

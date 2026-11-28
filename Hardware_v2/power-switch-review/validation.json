@@ -1,0 +1,124 @@
+{
+  "date": "2026-10-05",
+  "status": "USB_sleep_wake_and_battery_GPIO_control_user_reported_pass_remaining_tests_pending",
+  "manufacturing_release": false,
+  "upload_performed": true,
+  "user_will_prepare_hardware_later": false,
+  "resistor_dividers_retained": [
+    "R2",
+    "R3",
+    "R11",
+    "R12"
+  ],
+  "PCB_and_switch_pinmap_passed": true,
+  "switch_footprint_pin_pitch_mm": 2.5,
+  "switch_footprint_drill_mm": 0.8,
+  "host_tests": [
+    "PASS: OFF boot, 200 wake cycles, GPIO holds, bounce, timer rollover, API failures, IMU shutdown/readback",
+    "PASS: RUN/USB override, battery cutoff/restart, V6 waveform limits"
+  ],
+  "USB_CDC_disabled_build_rejected": true,
+  "modern_legacy_RMT_conflict_removed": true,
+  "UART0_GPIO44_competition_removed_from_verified_binary": true,
+  "physical_test_done": false,
+  "total_device_OFF_current_target_mA": 1,
+  "OFF_IR_receiver_still_powered": true,
+  "full_target_build": {
+    "result": "passed",
+    "core": "Arduino ESP32 3.3.2",
+    "CLI": "1.3.1",
+    "fqbn": "esp32:esp32:XIAO_ESP32S3:CDCOnBoot=default,USBMode=hwcdc,PSRAM=opi",
+    "LSM6DS_library": "4.7.4",
+    "text_and_static_flash_bytes": 359687,
+    "static_RAM_bytes": 23964,
+    "PlatformIO_declared_6_10_build": "not completed, dependency preparation stopped due to disk space"
+  },
+  "bench_target_build": {
+    "result": "passed",
+    "core": "Arduino ESP32 3.3.2",
+    "flash_bytes": 323055,
+    "static_RAM_bytes": 22364
+  },
+  "not_verified": [
+    "actual GPIO levels and LED power shutdown",
+    "IMU power-down readback on physical sensor",
+    "battery-only OFF current",
+    "charging completion and USB insertion/removal",
+    "switch/actuator fit and access in final case"
+  ],
+  "source_sha256": {
+    "src/main.cpp": "ac00fddae66a30e0ef8cea23130176a65ead6d44850ef37f1df73ad82b7700e2",
+    "src/power_switch_bench.cpp": "e7a3941cf656f6b8e17740778e5c0ab8f07c094d745730f745673002a8efdf3b",
+    "include/V6Pins.h": "6142557e98fd6d73d789bd36e2421f07c1d70897935e6d5c17b2c730b7f95055",
+    "include/V6SwitchPower.h": "daef4766e932e302f73a72ebf181f02c267433a6b4f8743afdc68fbdac94ff6d",
+    "include/V6PixelBuffer.h": "bfa334fd2b43a9b5ed4785e26cef65daa28629c15253bf5a6e081dfd4df89ee7",
+    "include/V6LedDriver.h": "2b1006f609e79bd922c6de9ae2faca03978029dfb3d3d9fbfb55daa7f8c7e11e",
+    "include/V6PowerPolicy.h": "4c5b476c02ae4f17e0802cfc4bf852c559e68bcc30371324980ae66dd9da437b"
+  },
+  "full_compiled_files_sha256": {
+    "RGBPowerCheck.ino.bin": "6ea3fc9a03b22e8a149c64fb2f75a4b42acd64a9abb0489a9a04316daf36f4d0",
+    "RGBPowerCheck.ino.bootloader.bin": "643a37f935e12aefc7b265c2de821444b1b92310cb84d3e523b13871d3ed88d6",
+    "RGBPowerCheck.ino.merged.bin": "1df3de29c3b8fe17a3e2300f7007eedae3ff1da5e7603b7bc4ef22b8b721a98a",
+    "RGBPowerCheck.ino.partitions.bin": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+  },
+  "bench_compiled_files_sha256": {
+    "RGBSwitchCheck.ino.bin": "729488cfa70ae933e3c4a7825197aa506d84bdf0254f9d173c1e9c4e38cf7619",
+    "RGBSwitchCheck.ino.bootloader.bin": "643a37f935e12aefc7b265c2de821444b1b92310cb84d3e523b13871d3ed88d6",
+    "RGBSwitchCheck.ino.merged.bin": "8fc6e3fbf5c3f071799b152d6255bff852c920d4878c55040fd53013846d3361",
+    "RGBSwitchCheck.ino.partitions.bin": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+  },
+  "shared_controller_packaging_verified": true,
+  "bench_USB_serial_no_UART0_verified": true,
+  "upload_performed_by": "user_report",
+  "physical_USB_bench_test": {
+    "date": "2026-10-06",
+    "evidence": "user_supplied_serial_log",
+    "sketch": "arduino/RGBSwitchCheck/RGBSwitchCheck.ino",
+    "observed_sleep_wake_cycles": 1,
+    "initial_boot": 1,
+    "wake_boot": 2,
+    "wake_cause": "EXT0",
+    "RUN_resumed": true,
+    "IMU_readback": "FAILED/ABSENT; expected only if sensor not connected",
+    "sensor_connection_reported": false,
+    "physical_GPIO_voltage_measured": false,
+    "battery_only_test_done": false,
+    "OFF_current_measured": false,
+    "charging_test_done": false,
+    "report": "physical-usb-test-20261006.md",
+    "repeated_test": {
+      "protocol_requested_cycles": 20,
+      "user_reported_pass": true,
+      "user_reply": "テストok",
+      "per_cycle_logs_provided": false
+    },
+    "OFF_boot_test": {
+      "user_reported_pass": true,
+      "user_reply": "ok",
+      "protocol": "OFF USB reconnect stays OFF, switch ON resumes RUN",
+      "raw_logs_provided": false
+    }
+  },
+  "last_review_date": "2026-10-06",
+  "battery_measurement": {
+    "status": "control_voltage_user_reported_pass_remaining_tests_pending",
+    "reason": "tester_not_available_now",
+    "date": "2026-10-06",
+    "battery_only_test_done": true,
+    "OFF_current_measured": false,
+    "next_steps": "../../docs/NEXT_STEPS.md"
+  },
+  "battery_only_control_voltage_test": {
+    "date": "2026-10-06",
+    "user_reported_pass": true,
+    "USB_disconnected": true,
+    "battery_connection_reported": "BAT+/GND",
+    "test_point": "D7 / GPIO44 versus GND",
+    "reported_sequence": "OFF about0V -> ON about3.3V -> OFF -> ON",
+    "raw_measurements_provided": false,
+    "Q3_Q4_and_LED_load_test_done": false,
+    "OFF_current_measured": false,
+    "GY521_test_done": false,
+    "scope": "control voltage only, not final assembled-device power validation"
+  }
+}

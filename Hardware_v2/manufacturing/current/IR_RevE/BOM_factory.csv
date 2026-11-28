@@ -1,0 +1,4 @@
+﻿Designator,Quantity,Manufacturer,MPN,Description,Footprint,Side,Technology
+C1,1,Yageo,CC0805KRX7R9BB104,100nF X7R 50V 0805,Capacitor_SMD:C_0805_2012Metric,Bottom,SMT
+R1,1,UNI-ROYAL,0805W8F2001T5E,2k 1% 0805,Resistor_SMD:R_0805_2012Metric,Bottom,SMT
+R4,1,UNI-ROYAL,0805W8F1000T5E,100R 1% 0805,Resistor_SMD:R_0805_2012Metric,Bottom,SMT

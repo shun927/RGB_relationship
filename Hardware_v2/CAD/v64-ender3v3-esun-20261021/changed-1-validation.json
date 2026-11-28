@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "source": "RGB_v64_ALL_7_Ender3V3_eSUN_PLA_Basic_ONE_PLATE.3mf",
+  "output": "RGB_v64_CHANGED_1_Upper_Ender3V3_eSUN_PLA_Basic.3mf",
+  "parts": 1,
+  "kept_object_ids": [
+    "2"
+  ],
+  "objects": [
+    {
+      "id": "2",
+      "name": "FRAME_UPPER_USB_ACCESS",
+      "bounds_mm": [
+        [
+          19.391537999999997,
+          13.889734700000005,
+          -4.169311296209344e-08
+        ],
+        [
+          110.291854,
+          110.6903667,
+          78.20000175830688
+        ]
+      ]
+    }
+  ],
+  "same_meshes_and_positions_as_full_7": true,
+  "same_print_settings": true,
+  "support_reduction_applied": false,
+  "slicer_run": false,
+  "sha256": "b29b374bbdee62086def55a09b5fc7c76652281ecdd610d912b464622fca01c1"
+}

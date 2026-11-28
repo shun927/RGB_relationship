@@ -1,0 +1,85 @@
+{
+ "status": "saved_readback",
+ "date": "2026-10-31",
+ "document": "rgb-ph3-chain-8-eq-ring v45",
+ "version": 46,
+ "isModified": false,
+ "change": "v2: smaller case with recessed PCB (-X lips, +X shelves), ring hugs the case, 8 LEDs evenly spaced at 45 deg on r 50.3; IR mount block on the LED side, seat pocket, case SHNS pockets open on top (v30); IR seat keyhole 0.35 mm, roofed nut slots (v32); port-mask threads flatted +-9.3 to slide through the seat keyhole, clamp ring 7.95 -> 6.5 mm, seat arms pared 0.5 mm inside (v33); slide-in IR clip IR_SLIDE_CLIP replaces the clamp ring and the mask threads, mask groove z 70.5..73.5 (root r 8.95), seat posts -> columns on the feet + short stubs beside the clip (v34); clip lead-in cut fixed (v35). Clip thickness variants 2.4-2.7 mm in hidden 99_IR_CLIP_VARIANTS; 2.0 mm clip (no notch) for the glued mask + rubber strip, now the assembly clip (v36); clips: snap 0.15 mm/side, handle to 28 mm with a 3.2 mm hole (v37); clip handle 28 -> 18 mm, 2.8 mm hole at 15 mm, notches 0.6 mm (v38); compact rounded clip 25 x 23 mm (tab r4 with 2.4 mm hole, fillets r2.5/r0.6), thickness dimples 0-4, assembly clip 2.5 mm (v39); snap claws on the IR seat (+-Y, 0.9 mm slabs, hook r 9.4 at z 70.6) hold the port mask, clip removed from the assembly (v40); plain IR seat for a glued port mask (v39 seat with the clip window closed, no claws) (v41); seat column-to-ring joints thickened: full-width ears up the ring, columns x+-4.4 to r16.5 above z65 (v42); old ear stub above z 76.6 trimmed (v43); crush ribs (0.25 mm) in the seat-foot nut slots (v44); nut-slot ribs lowered to 0.15 mm (v45); back to the clip (super glue failed): v39 clip seat + thick columns/stubs, full-width flush ears, 0.15 mm nut ribs; 2.5 mm compact clip in the assembly (v46)",
+ "printed_bodies": {
+  "EQ_FRAME_RING_HUB": {
+   "component": "EQ_FRAME_RING_HUB",
+   "volume_cm3": 22.2891,
+   "lumps": 1,
+   "mass_g_PLA": 27.64
+  },
+  "EQ_CENTRAL_CASE": {
+   "component": "EQ_CENTRAL_CASE",
+   "volume_cm3": 13.7052,
+   "lumps": 1,
+   "mass_g_PLA": 16.99
+  },
+  "IR_SPACER_RELIEVED_FOR_C1": {
+   "component": "05_IR_COMPLETE_SET",
+   "volume_cm3": 0.3598,
+   "lumps": 1,
+   "mass_g_PLA": 0.45
+  },
+  "ORDERED_IR_PORT_MASK_TX4p4_RX6p2": {
+   "component": "05_IR_COMPLETE_SET",
+   "volume_cm3": 1.9227,
+   "lumps": 1,
+   "mass_g_PLA": 2.38
+  },
+  "SELECTED_KEYED_SEAT_DEEP_IR_MOUNT": {
+   "component": "05_IR_COMPLETE_SET",
+   "volume_cm3": 2.3462,
+   "lumps": 1,
+   "mass_g_PLA": 2.91
+  },
+  "IR_SLIDE_CLIP": {
+   "component": "05_IR_COMPLETE_SET",
+   "volume_cm3": 0.4829,
+   "lumps": 1,
+   "mass_g_PLA": 0.6
+  }
+ },
+ "clip_variants": {
+  "IR_SLIDE_CLIP_T2p0": {
+   "component": "99_IR_CLIP_VARIANTS",
+   "volume_cm3": 0.3872,
+   "lumps": 1,
+   "mass_g_PLA": 0.48
+  },
+  "IR_SLIDE_CLIP_T2p4": {
+   "component": "99_IR_CLIP_VARIANTS",
+   "volume_cm3": 0.4641,
+   "lumps": 1,
+   "mass_g_PLA": 0.58
+  },
+  "IR_SLIDE_CLIP_T2p5": {
+   "component": "99_IR_CLIP_VARIANTS",
+   "volume_cm3": 0.4829,
+   "lumps": 1,
+   "mass_g_PLA": 0.6
+  },
+  "IR_SLIDE_CLIP_T2p6": {
+   "component": "99_IR_CLIP_VARIANTS",
+   "volume_cm3": 0.5017,
+   "lumps": 1,
+   "mass_g_PLA": 0.62
+  },
+  "IR_SLIDE_CLIP_T2p7": {
+   "component": "99_IR_CLIP_VARIANTS",
+   "volume_cm3": 0.5205,
+   "lumps": 1,
+   "mass_g_PLA": 0.65
+  },
+  "IR_SLIDE_CLIP_v39_ASSEMBLY": {
+   "component": "99_IR_CLIP_VARIANTS",
+   "volume_cm3": 0.4829,
+   "lumps": 1,
+   "mass_g_PLA": 0.6
+  }
+ },
+ "all_bodies": 225
+}

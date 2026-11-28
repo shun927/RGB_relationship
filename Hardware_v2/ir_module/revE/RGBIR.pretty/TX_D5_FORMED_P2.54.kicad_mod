@@ -1,0 +1,6 @@
+(footprint "TX_D5_FORMED_P2.54" (version 20260206) (generator "pcbnew") (layer "F.Cu") (attr through_hole)
+(property "Reference" "REF**" (at 0 3 0) (layer "F.SilkS") (effects (font (size 1 1))))
+(property "Value" "TX_D5_FORMED_P2.54" (at 0 -3 0) (layer "F.Fab") (effects (font (size 1 1))))
+(pad "1" thru_hole rect (at -1.27 0) (size 1.8 1.8) (drill 1.1) (layers "*.Cu" "*.Mask"))
+(pad "2" thru_hole circle (at 1.27 0) (size 1.8 1.8) (drill 1.1) (layers "*.Cu" "*.Mask"))
+)

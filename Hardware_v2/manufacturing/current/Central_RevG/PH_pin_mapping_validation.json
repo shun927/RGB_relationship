@@ -1,0 +1,184 @@
+{
+  "status": "public_library_pin_mapping_verified_order_preview_pending",
+  "units": "EasyEDA SVG unit=0.254 mm; PCB Y points down; CPL Y=-PCB Y",
+  "evidence": {
+    "J2": {
+      "url": "https://jlcpcb.com/user-center/lcsvg/svg.html?code=C131339&detail=1",
+      "origin": [
+        3997.5,
+        2997
+      ],
+      "pads": {
+        "1": [
+          4005.37,
+          2997
+        ],
+        "2": [
+          3997.5,
+          2997
+        ],
+        "3": [
+          3989.63,
+          2997
+        ]
+      },
+      "anchor": [
+        73.45,
+        100
+      ],
+      "angle": 270,
+      "matched_pins": [
+        {
+          "pin": "1",
+          "native": {
+            "xy": [
+              73.45,
+              102.0
+            ],
+            "net": "/LED_VBAT",
+            "hole_mm": 0.75
+          },
+          "transformed_library_xy": [
+            73.45,
+            101.99897999999997
+          ],
+          "error_mm": 0.001020000000025334
+        },
+        {
+          "pin": "2",
+          "native": {
+            "xy": [
+              73.45,
+              100.0
+            ],
+            "net": "/GND",
+            "hole_mm": 0.75
+          },
+          "transformed_library_xy": [
+            73.45,
+            100.0
+          ],
+          "error_mm": 0.0
+        },
+        {
+          "pin": "3",
+          "native": {
+            "xy": [
+              73.45,
+              98.0
+            ],
+            "net": "/LED_DATA",
+            "hole_mm": 0.75
+          },
+          "transformed_library_xy": [
+            73.45,
+            98.00102000000003
+          ],
+          "error_mm": 0.001020000000025334
+        }
+      ],
+      "max_error_mm": 0.001020000000025334
+    },
+    "J3": {
+      "url": "https://jlcpcb.com/user-center/lcsvg/svg.html?code=C131334&detail=1",
+      "origin": [
+        3993.563,
+        2997
+      ],
+      "pads": {
+        "1": [
+          4005.37,
+          2997
+        ],
+        "2": [
+          3997.5,
+          2997
+        ],
+        "3": [
+          3989.63,
+          2997
+        ],
+        "4": [
+          3981.75,
+          2997
+        ]
+      },
+      "anchor": [
+        115,
+        113.95
+      ],
+      "angle": 180,
+      "matched_pins": [
+        {
+          "pin": "1",
+          "native": {
+            "xy": [
+              112.0,
+              113.95
+            ],
+            "net": "/3V3",
+            "hole_mm": 0.75
+          },
+          "transformed_library_xy": [
+            112.00102200000005,
+            113.95
+          ],
+          "error_mm": 0.0010220000000487062
+        },
+        {
+          "pin": "2",
+          "native": {
+            "xy": [
+              114.0,
+              113.95
+            ],
+            "net": "/GND",
+            "hole_mm": 0.75
+          },
+          "transformed_library_xy": [
+            114.00000200000002,
+            113.95
+          ],
+          "error_mm": 2.000000023372195e-06
+        },
+        {
+          "pin": "3",
+          "native": {
+            "xy": [
+              116.0,
+              113.95
+            ],
+            "net": "/IR_TX",
+            "hole_mm": 0.75
+          },
+          "transformed_library_xy": [
+            115.998982,
+            113.95
+          ],
+          "error_mm": 0.0010180000000019618
+        },
+        {
+          "pin": "4",
+          "native": {
+            "xy": [
+              118.0,
+              113.95
+            ],
+            "net": "/IR_RX",
+            "hole_mm": 0.75
+          },
+          "transformed_library_xy": [
+            118.00050200000003,
+            113.95
+          ],
+          "error_mm": 0.0005020000000257596
+        }
+      ],
+      "max_error_mm": 0.0010220000000487062
+    }
+  },
+  "previous_1_2mm_perpendicular_shift_rejected": true,
+  "order_system_origin_and_angle_verified": false,
+  "factory_release": false,
+  "superseding_audit": "Central RevG adds C3; existing PH/SW pads unchanged. Original calculation provenance retained; no new physical approval."
+}
